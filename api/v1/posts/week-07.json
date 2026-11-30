@@ -1,0 +1,1067 @@
+{
+ "data": [
+  {
+   "id": "5178",
+   "created_time": "2026-09-14T07:15",
+   "campaign_week": 7,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "video",
+    "caption": "How to turn a syllabus into a weekly plan"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1268,
+    "clicks": 5,
+    "likes": 31,
+    "comments": 3,
+    "shares": 11,
+    "video_views": 638
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1518
+   }
+  },
+  {
+   "id": "5179",
+   "created_time": "2026-09-14T08:54",
+   "campaign_week": 7,
+   "platform": "YouTube",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "How Maya went from cramming to confident with Smiley"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 848,
+    "clicks": 4,
+    "likes": 17,
+    "comments": 2,
+    "shares": 3,
+    "video_views": 453
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1518
+   }
+  },
+  {
+   "id": "5111",
+   "created_time": "2026-09-14T17:19",
+   "campaign_week": 7,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "video",
+    "caption": "3 science-backed ways to remember more before exams"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "72902",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 60066,
+    "clicks": 483,
+    "likes": 1198,
+    "comments": 282,
+    "shares": 116,
+    "video_views": 31565
+   },
+   "conversions": {
+    "free_trials": 11,
+    "paid_subscriptions": 1,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "9600",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5373
+   }
+  },
+  {
+   "id": "5113",
+   "created_time": "2026-09-14T17:32",
+   "campaign_week": 7,
+   "platform": "Instagram",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "carousel",
+    "caption": "\"My son finally likes chemistry\": a parent's story"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 2002,
+    "clicks": 9,
+    "likes": 63,
+    "comments": 6,
+    "shares": 19,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5373
+   }
+  },
+  {
+   "id": "5249",
+   "created_time": "2026-09-15T17:45",
+   "campaign_week": 7,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Thought leadership",
+    "format": "text",
+    "caption": "What 2,000 teachers told us about AI in the classroom"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "23233",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 5923,
+    "clicks": 36,
+    "likes": 21,
+    "comments": 5,
+    "shares": 3,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 1
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "150000",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1739
+   }
+  },
+  {
+   "id": "5036",
+   "created_time": "2026-09-15T21:11",
+   "campaign_week": 7,
+   "platform": "TikTok",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "A teacher on what changed after one semester with Smiley"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "66698",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 80902,
+    "clicks": 1244,
+    "likes": 2060,
+    "comments": 482,
+    "shares": 211,
+    "video_views": 41775
+   },
+   "conversions": {
+    "free_trials": 57,
+    "paid_subscriptions": 8,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "76800",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4255
+   }
+  },
+  {
+   "id": "5110",
+   "created_time": "2026-09-16T08:02",
+   "campaign_week": 7,
+   "platform": "Instagram",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "\"My son finally likes chemistry\": a parent's story"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "80185",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 71125,
+    "clicks": 541,
+    "likes": 1089,
+    "comments": 100,
+    "shares": 351,
+    "video_views": 36296
+   },
+   "conversions": {
+    "free_trials": 34,
+    "paid_subscriptions": 2,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "19200",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5373
+   }
+  },
+  {
+   "id": "5037",
+   "created_time": "2026-09-16T13:04",
+   "campaign_week": 7,
+   "platform": "TikTok",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "video",
+    "caption": "Stuck at 11pm? Ask Smiley, your AI study partner"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "46485",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 51294,
+    "clicks": 723,
+    "likes": 1115,
+    "comments": 220,
+    "shares": 93,
+    "video_views": 35805
+   },
+   "conversions": {
+    "free_trials": 23,
+    "paid_subscriptions": 3,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "28800",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4255
+   }
+  },
+  {
+   "id": "5251",
+   "created_time": "2026-09-16T22:09",
+   "campaign_week": 7,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "carousel",
+    "caption": "A teacher on what changed after one semester with Smiley"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "21024",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 4625,
+    "clicks": 39,
+    "likes": 36,
+    "comments": 7,
+    "shares": 7,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 1
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "150000",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1739
+   }
+  },
+  {
+   "id": "5252",
+   "created_time": "2026-09-17T07:56",
+   "campaign_week": 7,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Thought leadership",
+    "format": "carousel",
+    "caption": "What 2,000 teachers told us about AI in the classroom"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 897,
+    "clicks": 3,
+    "likes": 9,
+    "comments": 0,
+    "shares": 4,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1739
+   }
+  },
+  {
+   "id": "5114",
+   "created_time": "2026-09-17T08:31",
+   "campaign_week": 7,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "image",
+    "caption": "A teacher on what changed after one semester with Smiley"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 3294,
+    "clicks": 19,
+    "likes": 85,
+    "comments": 15,
+    "shares": 8,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5373
+   }
+  },
+  {
+   "id": "5254",
+   "created_time": "2026-09-17T17:06",
+   "campaign_week": 7,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Thought leadership",
+    "format": "video",
+    "caption": "What 2,000 teachers told us about AI in the classroom"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 521,
+    "clicks": 1,
+    "likes": 6,
+    "comments": 0,
+    "shares": 3,
+    "video_views": 251
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1739
+   }
+  },
+  {
+   "id": "5253",
+   "created_time": "2026-09-17T22:29",
+   "campaign_week": 7,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "text",
+    "caption": "Free 14-day Pro trial ends Sunday"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 993,
+    "clicks": 2,
+    "likes": 10,
+    "comments": 2,
+    "shares": 3,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1739
+   }
+  },
+  {
+   "id": "5176",
+   "created_time": "2026-09-18T08:23",
+   "campaign_week": 7,
+   "platform": "YouTube",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "How Maya went from cramming to confident with Smiley"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "48899",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 32612,
+    "clicks": 196,
+    "likes": 369,
+    "comments": 62,
+    "shares": 73,
+    "video_views": 21012
+   },
+   "conversions": {
+    "free_trials": 14,
+    "paid_subscriptions": 2,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "19200",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1518
+   }
+  },
+  {
+   "id": "5250",
+   "created_time": "2026-09-18T08:58",
+   "campaign_week": 7,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "\"My son finally likes chemistry\": a parent's story"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "24762",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 6060,
+    "clicks": 30,
+    "likes": 54,
+    "comments": 10,
+    "shares": 10,
+    "video_views": 4164
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 1
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "150000",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1739
+   }
+  },
+  {
+   "id": "5040",
+   "created_time": "2026-09-18T12:43",
+   "campaign_week": 7,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "video",
+    "caption": "The 25-minute study method that actually works"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1825,
+    "clicks": 9,
+    "likes": 126,
+    "comments": 7,
+    "shares": 45,
+    "video_views": 1003
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4255
+   }
+  },
+  {
+   "id": "5038",
+   "created_time": "2026-09-19T08:08",
+   "campaign_week": 7,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "video",
+    "caption": "Student plan: first month $1"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "52711",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 58914,
+    "clicks": 631,
+    "likes": 1123,
+    "comments": 115,
+    "shares": 220,
+    "video_views": 34891
+   },
+   "conversions": {
+    "free_trials": 50,
+    "paid_subscriptions": 3,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "28800",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4255
+   }
+  },
+  {
+   "id": "5177",
+   "created_time": "2026-09-19T12:31",
+   "campaign_week": 7,
+   "platform": "YouTube",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "We gave 5 college creators Smiley for finals week"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "48514",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 33197,
+    "clicks": 374,
+    "likes": 503,
+    "comments": 82,
+    "shares": 115,
+    "video_views": 20166
+   },
+   "conversions": {
+    "free_trials": 20,
+    "paid_subscriptions": 3,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "28800",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1518
+   }
+  },
+  {
+   "id": "5181",
+   "created_time": "2026-09-19T13:43",
+   "campaign_week": 7,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "video",
+    "caption": "3 science-backed ways to remember more before exams"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1025,
+    "clicks": 3,
+    "likes": 36,
+    "comments": 3,
+    "shares": 13,
+    "video_views": 647
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1518
+   }
+  },
+  {
+   "id": "5112",
+   "created_time": "2026-09-19T16:21",
+   "campaign_week": 7,
+   "platform": "Instagram",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "carousel",
+    "caption": "Stuck at 11pm? Ask Smiley, your AI study partner"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 2452,
+    "clicks": 11,
+    "likes": 66,
+    "comments": 8,
+    "shares": 21,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5373
+   }
+  },
+  {
+   "id": "5180",
+   "created_time": "2026-09-20T08:16",
+   "campaign_week": 7,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "video",
+    "caption": "3 science-backed ways to remember more before exams"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1169,
+    "clicks": 3,
+    "likes": 33,
+    "comments": 1,
+    "shares": 12,
+    "video_views": 535
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1518
+   }
+  },
+  {
+   "id": "5041",
+   "created_time": "2026-09-20T19:00",
+   "campaign_week": 7,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "video",
+    "caption": "Back-to-school: 30% off Smiley Pro annual"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 2416,
+    "clicks": 22,
+    "likes": 125,
+    "comments": 14,
+    "shares": 16,
+    "video_views": 1589
+   },
+   "conversions": {
+    "free_trials": 2,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4255
+   }
+  },
+  {
+   "id": "5039",
+   "created_time": "2026-09-20T19:02",
+   "campaign_week": 7,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "\"My son finally likes chemistry\": a parent's story"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 4101,
+    "clicks": 32,
+    "likes": 296,
+    "comments": 25,
+    "shares": 78,
+    "video_views": 1952
+   },
+   "conversions": {
+    "free_trials": 2,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4255
+   }
+  }
+ ],
+ "paging": {
+  "week": 7,
+  "count": 23,
+  "next": "week-08.json"
+ }
+}

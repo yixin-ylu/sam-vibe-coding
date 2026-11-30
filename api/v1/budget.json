@@ -1,0 +1,436 @@
+{
+ "data": [
+  {
+   "campaign_week": 1,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 2,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 3,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 4,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 5,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 6,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 7,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 8,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 9,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 10,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 11,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 12,
+   "platform": "TikTok",
+   "planned_spend": {
+    "amount": "175000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 1,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 2,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 3,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 4,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 5,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 6,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 7,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 8,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 9,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 10,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 11,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 12,
+   "platform": "Instagram",
+   "planned_spend": {
+    "amount": "150000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 1,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 2,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 3,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 4,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 5,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 6,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 7,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 8,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 9,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 10,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 11,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 12,
+   "platform": "YouTube",
+   "planned_spend": {
+    "amount": "100000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 1,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 2,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 3,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 4,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 5,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 6,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 7,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 8,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 9,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 10,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 11,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  },
+  {
+   "campaign_week": 12,
+   "platform": "LinkedIn",
+   "planned_spend": {
+    "amount": "75000",
+    "currency": "USD",
+    "unit": "cents"
+   }
+  }
+ ]
+}

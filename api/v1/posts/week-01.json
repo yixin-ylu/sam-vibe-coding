@@ -1,0 +1,1159 @@
+{
+ "data": [
+  {
+   "id": "5078",
+   "created_time": "2026-08-03T16:42",
+   "campaign_week": 1,
+   "platform": "Instagram",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "carousel",
+    "caption": "Free 14-day Pro trial ends Sunday"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 2918,
+    "clicks": 20,
+    "likes": 68,
+    "comments": 7,
+    "shares": 22,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 2,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4500
+   }
+  },
+  {
+   "id": "5079",
+   "created_time": "2026-08-03T17:58",
+   "campaign_week": 1,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "Creator challenge: study with me + Smiley"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 6170,
+    "clicks": 55,
+    "likes": 355,
+    "comments": 31,
+    "shares": 74,
+    "video_views": 4078
+   },
+   "conversions": {
+    "free_trials": 4,
+    "paid_subscriptions": 1,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "9600",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4500
+   }
+  },
+  {
+   "id": "5144",
+   "created_time": "2026-08-03T19:32",
+   "campaign_week": 1,
+   "platform": "YouTube",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "A teacher on what changed after one semester with Smiley"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1254,
+    "clicks": 5,
+    "likes": 41,
+    "comments": 4,
+    "shares": 6,
+    "video_views": 829
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1200
+   }
+  },
+  {
+   "id": "5217",
+   "created_time": "2026-08-04T16:52",
+   "campaign_week": 1,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "carousel",
+    "caption": "\"My son finally likes chemistry\": a parent's story"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 793,
+    "clicks": 3,
+    "likes": 15,
+    "comments": 1,
+    "shares": 4,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1500
+   }
+  },
+  {
+   "id": "5003",
+   "created_time": "2026-08-04T17:41",
+   "campaign_week": 1,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "video",
+    "caption": "Stuck at 11pm? Ask Smiley, your AI study partner"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "55344",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 62279,
+    "clicks": 664,
+    "likes": 1224,
+    "comments": 101,
+    "shares": 409,
+    "video_views": 32157
+   },
+   "conversions": {
+    "free_trials": 43,
+    "paid_subscriptions": 3,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "28800",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 3000
+   }
+  },
+  {
+   "id": "5004",
+   "created_time": "2026-08-04T17:47",
+   "campaign_week": 1,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "video",
+    "caption": "How to turn a syllabus into a weekly plan"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1319,
+    "clicks": 6,
+    "likes": 81,
+    "comments": 5,
+    "shares": 18,
+    "video_views": 620
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 3000
+   }
+  },
+  {
+   "id": "5215",
+   "created_time": "2026-08-04T20:53",
+   "campaign_week": 1,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Thought leadership",
+    "format": "carousel",
+    "caption": "AI should explain, not answer: our pedagogy principles"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1250,
+    "clicks": 4,
+    "likes": 17,
+    "comments": 1,
+    "shares": 4,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1500
+   }
+  },
+  {
+   "id": "5001",
+   "created_time": "2026-08-05T13:06",
+   "campaign_week": 1,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "POV: your AI tutor won't let you skip the hard part"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "56901",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 63535,
+    "clicks": 1066,
+    "likes": 2606,
+    "comments": 277,
+    "shares": 507,
+    "video_views": 29965
+   },
+   "conversions": {
+    "free_trials": 82,
+    "paid_subscriptions": 5,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "48000",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 3000
+   }
+  },
+  {
+   "id": "5005",
+   "created_time": "2026-08-06T07:58",
+   "campaign_week": 1,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "video",
+    "caption": "60 seconds: Smiley turns your notes into a practice quiz"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1031,
+    "clicks": 5,
+    "likes": 39,
+    "comments": 4,
+    "shares": 12,
+    "video_views": 655
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 3000
+   }
+  },
+  {
+   "id": "5211",
+   "created_time": "2026-08-06T12:39",
+   "campaign_week": 1,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Thought leadership",
+    "format": "text",
+    "caption": "Webinar: responsible AI tutoring in K-12"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "27110",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 6206,
+    "clicks": 33,
+    "likes": 21,
+    "comments": 2,
+    "shares": 8,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 2
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "300000",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1500
+   }
+  },
+  {
+   "id": "5214",
+   "created_time": "2026-08-06T13:07",
+   "campaign_week": 1,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "\"My son finally likes chemistry\": a parent's story"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 522,
+    "clicks": 1,
+    "likes": 9,
+    "comments": 1,
+    "shares": 3,
+    "video_views": 283
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1500
+   }
+  },
+  {
+   "id": "5216",
+   "created_time": "2026-08-06T13:26",
+   "campaign_week": 1,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "carousel",
+    "caption": "\"My son finally likes chemistry\": a parent's story"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 748,
+    "clicks": 2,
+    "likes": 16,
+    "comments": 2,
+    "shares": 5,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1500
+   }
+  },
+  {
+   "id": "5077",
+   "created_time": "2026-08-06T17:36",
+   "campaign_week": 1,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "video",
+    "caption": "How to turn a syllabus into a weekly plan"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 3232,
+    "clicks": 16,
+    "likes": 141,
+    "comments": 8,
+    "shares": 42,
+    "video_views": 1552
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4500
+   }
+  },
+  {
+   "id": "5006",
+   "created_time": "2026-08-06T22:19",
+   "campaign_week": 1,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "video",
+    "caption": "The 25-minute study method that actually works"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 3258,
+    "clicks": 13,
+    "likes": 306,
+    "comments": 36,
+    "shares": 94,
+    "video_views": 1970
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 3000
+   }
+  },
+  {
+   "id": "5147",
+   "created_time": "2026-08-06T22:29",
+   "campaign_week": 1,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "POV: your AI tutor won't let you skip the hard part"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1096,
+    "clicks": 7,
+    "likes": 53,
+    "comments": 3,
+    "shares": 17,
+    "video_views": 730
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1200
+   }
+  },
+  {
+   "id": "5142",
+   "created_time": "2026-08-07T07:26",
+   "campaign_week": 1,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "video",
+    "caption": "Back-to-school: 30% off Smiley Pro annual"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "37030",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 28722,
+    "clicks": 199,
+    "likes": 249,
+    "comments": 22,
+    "shares": 52,
+    "video_views": 16778
+   },
+   "conversions": {
+    "free_trials": 19,
+    "paid_subscriptions": 1,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "9600",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1200
+   }
+  },
+  {
+   "id": "5146",
+   "created_time": "2026-08-07T08:55",
+   "campaign_week": 1,
+   "platform": "YouTube",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "video",
+    "caption": "The 25-minute study method that actually works"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 849,
+    "clicks": 3,
+    "likes": 20,
+    "comments": 1,
+    "shares": 8,
+    "video_views": 449
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1200
+   }
+  },
+  {
+   "id": "5002",
+   "created_time": "2026-08-07T19:16",
+   "campaign_week": 1,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "video",
+    "caption": "Back-to-school: 30% off Smiley Pro annual"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "52200",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 56752,
+    "clicks": 918,
+    "likes": 997,
+    "comments": 135,
+    "shares": 272,
+    "video_views": 34611
+   },
+   "conversions": {
+    "free_trials": 86,
+    "paid_subscriptions": 6,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "57600",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 3000
+   }
+  },
+  {
+   "id": "5143",
+   "created_time": "2026-08-08T13:14",
+   "campaign_week": 1,
+   "platform": "YouTube",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "video",
+    "caption": "60 seconds: Smiley turns your notes into a practice quiz"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "63451",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 44137,
+    "clicks": 342,
+    "likes": 419,
+    "comments": 27,
+    "shares": 112,
+    "video_views": 23275
+   },
+   "conversions": {
+    "free_trials": 27,
+    "paid_subscriptions": 5,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "48000",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1200
+   }
+  },
+  {
+   "id": "5076",
+   "created_time": "2026-08-08T16:25",
+   "campaign_week": 1,
+   "platform": "Instagram",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "image",
+    "caption": "3 science-backed ways to remember more before exams"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "41292",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 35949,
+    "clicks": 287,
+    "likes": 514,
+    "comments": 67,
+    "shares": 106,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 12,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4500
+   }
+  },
+  {
+   "id": "5213",
+   "created_time": "2026-08-08T19:42",
+   "campaign_week": 1,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Thought leadership",
+    "format": "image",
+    "caption": "Webinar: responsible AI tutoring in K-12"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "26437",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 6019,
+    "clicks": 36,
+    "likes": 25,
+    "comments": 3,
+    "shares": 8,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 2
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "300000",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1500
+   }
+  },
+  {
+   "id": "5145",
+   "created_time": "2026-08-08T21:25",
+   "campaign_week": 1,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "POV: your AI tutor won't let you skip the hard part"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1135,
+    "clicks": 5,
+    "likes": 53,
+    "comments": 5,
+    "shares": 11,
+    "video_views": 760
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1200
+   }
+  },
+  {
+   "id": "5075",
+   "created_time": "2026-08-09T13:59",
+   "campaign_week": 1,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "carousel",
+    "caption": "How Maya went from cramming to confident with Smiley"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "48056",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 42644,
+    "clicks": 519,
+    "likes": 580,
+    "comments": 69,
+    "shares": 163,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 47,
+    "paid_subscriptions": 13,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "124800",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4500
+   }
+  },
+  {
+   "id": "5074",
+   "created_time": "2026-08-09T19:47",
+   "campaign_week": 1,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "carousel",
+    "caption": "POV: your AI tutor won't let you skip the hard part"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "51419",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 46305,
+    "clicks": 729,
+    "likes": 1022,
+    "comments": 87,
+    "shares": 274,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 52,
+    "paid_subscriptions": 11,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "105600",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4500
+   }
+  },
+  {
+   "id": "5212",
+   "created_time": "2026-08-09T22:05",
+   "campaign_week": 1,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Thought leadership",
+    "format": "image",
+    "caption": "Webinar: responsible AI tutoring in K-12"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "22634",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 5171,
+    "clicks": 38,
+    "likes": 23,
+    "comments": 1,
+    "shares": 7,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 2
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "300000",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1500
+   }
+  }
+ ],
+ "paging": {
+  "week": 1,
+  "count": 25,
+  "next": "week-02.json"
+ }
+}

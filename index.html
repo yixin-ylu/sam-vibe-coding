@@ -49,10 +49,10 @@
       for a realistic case: a <strong>$60,000 EdTech launch campaign</strong>.
       Every demo below runs in Google Colab in your browser, with nothing to install.</p>
     <div class="btns">
-      <a class="btn primary" href="https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/01_prompt_to_code.ipynb">Start Demo 1 in Colab</a>
+      <a class="btn primary" href="https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/01_collect_data.ipynb">Start Demo 1 in Colab</a>
       <a class="btn" href="https://github.com/yixin-ylu/sam-vibe-coding">View code on GitHub</a>
     </div>
-    <img class="shot" src="assets/dashboard.png" alt="SAM dashboard showing KPI tiles, weekly engagement by platform, engagement by content format, and a best-time-to-post heatmap">
+    <img class="shot" src="assets/dashboard.png" alt="Smiley campaign dashboard: totals, weekly paid spend vs. plan, and cost per trial vs. cost per customer by platform">
   </div>
 </header>
 
@@ -72,14 +72,14 @@
 
   <h2>Demo programs</h2>
   <div class="grid">
-    <div class="card"><h3><span class="num">1</span>Prompt → tested code</h3>
+    <div class="card"><h3><span class="num">1</span>Collect the data from an API</h3>
+      <div class="tags"><span class="tag">REST</span><span class="tag">JSON</span><span class="tag">pagination</span><span class="tag">cleaning</span></div>
+      <p>Pull Smiley's campaign data from a simulated ad-platform API: follow page links, flatten nested JSON, convert cents to dollars, and remove duplicates. Extension: real public posts from Bluesky.</p>
+      <div class="links"><a href="https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/01_collect_data.ipynb">Open in Colab</a><a href="https://github.com/yixin-ylu/sam-vibe-coding/tree/main/demos/01_collect_data">Code</a></div></div>
+    <div class="card"><h3><span class="num">2</span>Prompt → tested code</h3>
       <div class="tags"><span class="tag">prompting</span><span class="tag">pandas</span><span class="tag">pytest</span></div>
-      <p>"Which channel is paying off?" One well-specified prompt turns that into CPM, CTR, CPA, CAC, ROAS and pipeline per dollar by channel, plus tests.</p>
-      <div class="links"><a href="https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/01_prompt_to_code.ipynb">Open in Colab</a><a href="https://github.com/yixin-ylu/sam-vibe-coding/tree/main/demos/01_prompt_to_code">Code</a></div></div>
-    <div class="card"><h3><span class="num">2</span>Collect data from a real API</h3>
-      <div class="tags"><span class="tag">REST</span><span class="tag">JSON</span><span class="tag">pagination</span></div>
-      <p>Benchmark competitors: pull public posts from Bluesky's open API (no key needed), flatten the JSON, and save a CSV. Includes the three things the AI got wrong.</p>
-      <div class="links"><a href="https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/02_collect_data.ipynb">Open in Colab</a><a href="https://github.com/yixin-ylu/sam-vibe-coding/tree/main/demos/02_collect_data">Code</a></div></div>
+      <p>"Which channel is paying off?" One well-specified prompt turns the collected data into CTR, CPA, CAC, ROAS and pipeline per dollar by channel, plus tests.</p>
+      <div class="links"><a href="https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/02_prompt_to_code.ipynb">Open in Colab</a><a href="https://github.com/yixin-ylu/sam-vibe-coding/tree/main/demos/02_prompt_to_code">Code</a></div></div>
     <div class="card"><h3><span class="num">3</span>Campaign dashboard</h3>
       <div class="tags"><span class="tag">Plotly</span><span class="tag">Streamlit</span><span class="tag">deploy</span></div>
       <p>Built in six prompts: spend vs. plan, CPA vs. CAC, diminishing returns, funnels by audience, and a content-pillar heatmap. It runs inline in Colab or as a web app.</p>
@@ -90,7 +90,7 @@
       <div class="links"><a href="https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/04_automation.ipynb">Open in Colab</a><a href="https://github.com/yixin-ylu/sam-vibe-coding/tree/main/demos/04_automation">Code</a></div></div>
     <div class="card"><h3><span class="num">5</span>Sentiment &amp; issue warning</h3>
       <div class="tags"><span class="tag">NLP</span><span class="tag">monitoring</span></div>
-      <p>Scores 1,496 comments with VADER and keyword topics, tracks net sentiment by audience, and catches the week-7 privacy rumour.</p>
+      <p>Scores 1,496 comments with VADER and keyword topics, tracks net sentiment by audience, and catches the week-7 privacy rumor.</p>
       <div class="links"><a href="https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/05_sentiment.ipynb">Open in Colab</a><a href="https://github.com/yixin-ylu/sam-vibe-coding/tree/main/demos/05_sentiment">Code</a></div></div>
     <div class="card"><h3><span class="num">6</span>LLM features with Gemini</h3>
       <div class="tags"><span class="tag ai">Gemini API · free</span><span class="tag">structured output</span></div>
@@ -110,21 +110,22 @@
     <li>For Demo 7, add an <code>ANTHROPIC_API_KEY</code> (about $0.15–$0.60 per run).</li>
   </ol>
 
-  <h2>14-week course at a glance</h2>
+  <h2>Building blocks</h2>
   <div class="tablewrap"><table>
-    <tr><th>Weeks</th><th>Theme</th><th>Demo</th><th>Deliverable</th></tr>
-    <tr><td>1–2</td><td>Orientation: AI tools, prompting, Git</td><td>1</td><td>Tested KPI script</td></tr>
-    <tr><td>3–4</td><td>API basics, OAuth 2.0</td><td>2</td><td>Working data fetch</td></tr>
-    <tr><td>5–6</td><td>Data collection &amp; storage</td><td>2</td><td>Clean, append-only dataset</td></tr>
-    <tr><td>7–8</td><td>Visualization</td><td>3</td><td>Interactive dashboard</td></tr>
-    <tr><td>9–10</td><td>Automation &amp; AI features</td><td>4–6</td><td>Automated report + LLM feature</td></tr>
-    <tr><td>11–12</td><td>Iteration, peer review, agents</td><td>7</td><td>Tested, audited application</td></tr>
-    <tr><td>13–14</td><td>Demo Day, portfolio, AI ethics</td><td>all</td><td>Live demo + portfolio README</td></tr>
+    <tr><th>Block</th><th>What students do</th><th>Demo</th><th>Deliverable</th></tr>
+    <tr><td>1. Getting started</td><td>Set up tools; write a first program with AI</td><td>2</td><td>A first tested program</td></tr>
+    <tr><td>2. Collecting data</td><td>Request campaign data from an API; clean and save it</td><td>1</td><td>A working data collector</td></tr>
+    <tr><td>3. Analysis</td><td>Compute ad metrics (e.g., cost per customer)</td><td>2</td><td>Tested metrics by channel</td></tr>
+    <tr><td>4. Dashboard</td><td>Build interactive charts in a web app</td><td>3</td><td>A working dashboard</td></tr>
+    <tr><td>5. Automation + AI</td><td>Code builds the weekly report from new data and flags problems; AI tags comments by topic</td><td>4–7</td><td>A report produced each week with no manual work</td></tr>
+    <tr><td>6. Testing &amp; demo</td><td>Peer code review; pitch to a "client"</td><td>all</td><td>Live demo + portfolio</td></tr>
   </table></div>
+  <p><strong>Stand-alone course:</strong> all six blocks, about two weeks each. <strong>Within your course:</strong> pick one or two blocks
+    (see the <a href="https://github.com/yixin-ylu/sam-vibe-coding/blob/main/course-modules/README.md">plug-in modules</a>).</p>
 
   <h2>For instructors</h2>
   <div class="grid">
-    <div class="card"><h3>Exercises</h3><p>Week-by-week exercises, each with a prompt starter, acceptance criteria and a reflection step.</p>
+    <div class="card"><h3>Exercises</h3><p>Exercises for each building block, each with a prompt starter, acceptance criteria and a reflection step.</p>
       <div class="links"><a href="https://github.com/yixin-ylu/sam-vibe-coding/blob/main/exercises/README.md">Open exercises</a></div></div>
     <div class="card"><h3>Plug-in modules</h3><p>Sessions of one class to four weeks for Marketing, Analytics, Operations, Strategy and Entrepreneurship courses, plus the same recipe applied to other domains.</p>
       <div class="links"><a href="https://github.com/yixin-ylu/sam-vibe-coding/blob/main/course-modules/README.md">Open modules</a></div></div>

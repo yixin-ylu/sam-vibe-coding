@@ -34,34 +34,50 @@ KEY_HELP = """**API keys: never paste them into code.** In Colab, click the 🔑
 sidebar, add a secret named `{name}`, and switch on *Notebook access*. Get a key here: {url}"""
 
 NOTEBOOKS = {
-    "01_prompt_to_code.ipynb": [
-        ("md", "# Demo 1: from a prompt to working code\n{badge}\n\n" + CASE + "\n\nThe CMO asks *“which channel "
-               "is actually paying off?”*. The student writes the **specification**, including KPI definitions, "
-               "the AI writes the code, and the student **verifies** it with tests."),
+    "01_collect_data.ipynb": [
+        ("md", "# Demo 1: collect Smiley's campaign data from an API\n{badge}\n\n" + CASE + "\n\n"
+               "Step 1 of the pipeline: **collect → clean → analyze → dashboard → report**. Real ad accounts are private, "
+               "so Smiley's data is published as a *simulated ad-platform API*: JSON pages, a `next` link, money in cents, "
+               "and overlapping pages that create duplicates if you are not careful."),
         ("code", SETUP),
-        ("code", "from IPython.display import Markdown\nMarkdown(open('demos/01_prompt_to_code/PROMPT.md', encoding='utf-8').read())"),
+        ("md", "## Look at one raw API response first"),
+        ("code", "import json, urllib.request\nBASE = 'https://yixin-ylu.github.io/sam-vibe-coding/api/v1/'\n"
+                 "try:\n    page = json.load(urllib.request.urlopen(BASE + 'posts/week-01.json'))\n"
+                 "except Exception:\n    page = json.load(open('api/v1/posts/week-01.json'))  # offline copy\n"
+                 "print(json.dumps(page['data'][0], indent=1))\nprint('next page:', page['paging']['next'])"),
+        ("md", "**Discuss:** which fields need cleaning before analysis? (Hint: `spend`, `buying_type`, nested `metrics`.)"),
+        ("md", "## Collect all 12 weeks"),
+        ("code", "!python demos/01_collect_data/fetch_smiley.py"),
+        ("md", "No internet, or the site is down? Add `--offline` to read the copy of the API in the repository. "
+               "`--through-week 7` collects only the data available by week 7."),
+        ("md", "## Check the collection: never trust data you have not checked"),
+        ("code", "import pandas as pd\ndf = pd.read_csv('data/campaign_posts.csv')\n"
+                 "print(len(df), 'posts;', df.post_id.duplicated().sum(), 'duplicate ids')\n"
+                 "print('paid spend: $%s (plan: $60,000)' % format(df.spend_usd.sum(), ',.0f'))\n"
+                 "df.groupby('platform')[['spend_usd', 'impressions', 'clicks', 'trials', 'paid_conversions']].sum()"),
+        ("code", "!python -m pytest -q demos/01_collect_data"),
+        ("md", "## Your turn (Exercise 1.1)\nAsk an AI assistant to write the collector *without* telling it that pages overlap "
+               "or that money is in cents. Run it. How many rows and how much spend does it report? Did it handle both traps, "
+               "and which check proves it? Compare with other teams."),
+        ("md", "## Extension: a real public API\nThe same fetch → parse → save pattern works on live platforms. Bluesky's public "
+               "API needs no key: pull recent posts from an education brand and compare engagement."),
+        ("code", "!python demos/01_collect_data/fetch_bluesky.py --actor bsky.app --pages 2"),
+    ],
+    "02_prompt_to_code.ipynb": [
+        ("md", "# Demo 2: from a prompt to working code\n{badge}\n\n" + CASE + "\n\nThe data collected in Demo 1 is ready. "
+               "The CMO asks *“which channel is actually paying off?”*. The student writes the **specification**, including KPI "
+               "definitions, the AI writes the code, and the student **verifies** it with tests."),
+        ("code", SETUP),
+        ("code", "from IPython.display import Markdown\nMarkdown(open('demos/02_prompt_to_code/PROMPT.md', encoding='utf-8').read())"),
         ("md", "## Run the code the AI produced"),
-        ("code", "!python demos/01_prompt_to_code/campaign_kpis.py"),
+        ("code", "!python demos/02_prompt_to_code/campaign_kpis.py"),
         ("md", "**Discuss:** rank the channels by CPA, then by CAC, then by pipeline per dollar. "
                "Why do the rankings disagree? Which one should drive the budget?"),
         ("md", "## Verify it: never trust code you have not tested"),
-        ("code", "!python -m pytest -q demos/01_prompt_to_code"),
-        ("md", "## Your turn (Exercise 1.2)\nClick **✨ Generate** in an empty code cell (Gemini in Colab, free) and ask for "
+        ("code", "!python -m pytest -q demos/02_prompt_to_code"),
+        ("md", "## Your turn (Exercise 2.2)\nClick **✨ Generate** in an empty code cell (Gemini in Colab, free) and ask for "
                "*CAC by audience segment for paid posts, as a bar chart*. Then verify one bar by hand."),
         ("code", "import pandas as pd\ndf = pd.read_csv('data/campaign_posts.csv')\ndf.head()"),
-    ],
-    "02_collect_data.ipynb": [
-        ("md", "# Demo 2: collecting data from a real social-media API\n{badge}\n\n"
-               "Before a campaign, marketers benchmark competitors' public channels. Bluesky's public API needs no key, "
-               "so we can learn **endpoint → JSON → table → CSV** right away."),
-        ("code", SETUP),
-        ("code", "!python demos/02_collect_data/fetch_bluesky.py --actor bsky.app --pages 2"),
-        ("md", "No internet, or the API is down? Run with `--offline` to use a saved real response instead."),
-        ("code", "import glob, pandas as pd\npath = sorted(glob.glob('data/bluesky_*.csv'))[-1]\n"
-                 "posts = pd.read_csv(path)\nposts['engagement'] = posts[['likes','reposts','replies','quotes']].sum(axis=1)\n"
-                 "posts.sort_values('engagement', ascending=False).head(10)"),
-        ("md", "## Your turn (Exercise 2.1)\nFind two **public organisation** accounts in education or EdTech on Bluesky "
-               "(search on bsky.app), fetch both, and compare posting cadence and engagement per post."),
     ],
     "03_dashboard.ipynb": [
         ("md", "# Demo 3: the campaign dashboard\n{badge}\n\n" + CASE + "\n\nThe same charts as the Streamlit app, "
@@ -92,9 +108,9 @@ NOTEBOOKS = {
                "and alert rules, generated every Monday without anyone opening a spreadsheet."),
         ("code", SETUP),
         ("code", "!python demos/04_automation/weekly_report.py --week 7"),
-        ("md", "Week 7 is the privacy-incident week. Now week 10, after the team scaled TikTok spend:"),
-        ("code", "!python demos/04_automation/weekly_report.py --week 10"),
-        ("code", "from IPython.display import HTML\nHTML(open('reports/weekly_report_wk10.html', encoding='utf-8').read())"),
+        ("md", "Week 7 is the privacy-incident week. Now week 9, the first week the team scaled TikTok spend:"),
+        ("code", "!python demos/04_automation/weekly_report.py --week 9"),
+        ("code", "from IPython.display import HTML\nHTML(open('reports/weekly_report_wk09.html', encoding='utf-8').read())"),
         ("md", "To run it **every Monday automatically**, see `demos/04_automation/README.md` "
                "(cron, Windows Task Scheduler, or GitHub Actions)."),
     ],
@@ -123,7 +139,7 @@ NOTEBOOKS = {
                "Then critique it: is every claim approved?"),
         ("code", "import sys, os; sys.path.insert(0, 'demos')\nfrom keys import require_key\nfrom google import genai\n"
                  "client = genai.Client(api_key=require_key('GEMINI_API_KEY', 'https://aistudio.google.com/apikey'))\n"
-                 "prompt = ('Draft a 3-sentence public statement for Smiley, an AI-tutoring app, responding to a viral rumour '\n"
+                 "prompt = ('Draft a 3-sentence public statement for Smiley, an AI-tutoring app, responding to a viral rumor '\n"
                  "          'that it trains its AI on student homework. Approved fact: Smiley does not use student work to train its AI. '\n"
                  "          'Tone: calm, transparent, no defensiveness. Offer a live Q&A with the Chief Privacy Officer.')\n"
                  "print(client.models.generate_content(model=os.environ.get('GEMINI_MODEL', 'gemini-flash-latest'), contents=prompt).text)"),
@@ -139,7 +155,7 @@ NOTEBOOKS = {
         ("code", "!python demos/07_claude_agent/strategist_agent.py"),
         ("code", "from IPython.display import Markdown\nMarkdown(open('reports/strategy_memo.md', encoding='utf-8').read())"),
         ("md", "## Your turn (Exercise 7.1)\nVerify **three numbers** in the memo against the dashboard (Demo 3) or "
-               "the KPI script (Demo 1). Did the agent treat CPA, CAC and pipeline correctly? Did it check significance "
+               "the KPI script (Demo 2). Did the agent treat CPA, CAC and pipeline correctly? Did it check significance "
                "before calling the A/B test?"),
         ("code", "!python demos/07_claude_agent/strategist_agent.py --goal \"Should we cut LinkedIn and move that budget to Instagram parents?\""),
     ],

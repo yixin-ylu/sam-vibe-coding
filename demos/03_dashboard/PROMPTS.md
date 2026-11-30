@@ -5,7 +5,7 @@ testable step**, which is the habit the course grades under *AI Workflow Design*
 
 | # | Prompt (abridged) | What the student checks before the next prompt |
 |---|---|---|
-| 1 | "Create a Streamlit app that loads `data/campaign_posts.csv` and `data/budget_plan.csv` and shows KPI tiles: paid spend (and % vs plan), free trials, paying customers, blended CAC, first-year ROAS, school demo requests." | Do spend and CAC match the Demo 1 script? |
+| 1 | "Create a Streamlit app that loads `data/campaign_posts.csv` and `data/budget_plan.csv` and shows KPI tiles: paid spend (and % vs plan), free trials, paying customers, blended CAC, first-year ROAS, school demo requests." | Do spend and CAC match the Demo 2 script? |
 | 2 | "Add sidebar filters: platform, audience segment, paid/organic, and a week-range slider. Every tile and chart must respect them." | Filter to TikTok + paid. Does spend match a pandas one-liner? |
 | 3 | "Add a stacked bar of weekly spend by platform with the plan as a dashed line, and a grouped bar comparing CPA and CAC for TikTok, Instagram and YouTube." | Which weeks overspend? Why is TikTok's CPA bar short but its CAC bar tall? |
 | 4 | "Add a funnel (clicks → trials → paying customers) by segment, and a line chart of trials per 1,000 clicks by segment and week." | Do you see week 7? What happened? (→ Demo 5) |

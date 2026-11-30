@@ -1,17 +1,17 @@
-"""Demo 2: collect real social-media data from a public REST API.
+"""Demo 1 extension: collect real public posts from a social-media API (Bluesky).
 
 Bluesky exposes a public, read-only API that needs NO key and NO OAuth, which
 makes it ideal for a first API lesson. Later weeks swap in platforms that need
 OAuth 2.0 (Meta, LinkedIn, TikTok) using the same fetch -> parse -> save pattern.
 
 Usage:
-    python demos/02_collect_data/fetch_bluesky.py                 # default account
-    python demos/02_collect_data/fetch_bluesky.py --actor nasa.gov --pages 3
-    python demos/02_collect_data/fetch_bluesky.py --offline       # no internet? use sample file
+    python demos/01_collect_data/fetch_bluesky.py                 # default account
+    python demos/01_collect_data/fetch_bluesky.py --actor nasa.gov --pages 3
+    python demos/01_collect_data/fetch_bluesky.py --offline       # no internet? use sample file
 
 Concepts shown: REST endpoint + query params, JSON parsing, pagination with a
 cursor, polite rate limiting, error handling, saving to CSV.
-Only public, organisational accounts should be used in class (Responsible AI rules).
+Only public, organizational accounts should be used in class (Responsible AI rules).
 """
 from __future__ import annotations
 

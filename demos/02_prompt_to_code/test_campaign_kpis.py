@@ -29,4 +29,4 @@ def test_cac_by_hand():
     k = channel_kpis(df).loc["TikTok"]
     assert k.CAC == pytest.approx(100)
     assert k.CPA == pytest.approx(10)
-    assert math.isnan(k.cost_per_demo)
+    assert k["pipeline_per_$"] == 0

@@ -1,0 +1,284 @@
+{
+ "data": [
+  {
+   "date": "2026-08-24",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 8619,
+    "clicks": 78,
+    "free_trials": 3
+   }
+  },
+  {
+   "date": "2026-08-24",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 9392,
+    "clicks": 110,
+    "free_trials": 10
+   }
+  },
+  {
+   "date": "2026-08-25",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 9639,
+    "clicks": 112,
+    "free_trials": 10
+   }
+  },
+  {
+   "date": "2026-08-25",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 9642,
+    "clicks": 120,
+    "free_trials": 4
+   }
+  },
+  {
+   "date": "2026-08-26",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 9787,
+    "clicks": 95,
+    "free_trials": 4
+   }
+  },
+  {
+   "date": "2026-08-26",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 10009,
+    "clicks": 137,
+    "free_trials": 14
+   }
+  },
+  {
+   "date": "2026-08-27",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 9051,
+    "clicks": 99,
+    "free_trials": 7
+   }
+  },
+  {
+   "date": "2026-08-27",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 8993,
+    "clicks": 91,
+    "free_trials": 3
+   }
+  },
+  {
+   "date": "2026-08-28",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 10918,
+    "clicks": 125,
+    "free_trials": 8
+   }
+  },
+  {
+   "date": "2026-08-28",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 9179,
+    "clicks": 129,
+    "free_trials": 10
+   }
+  },
+  {
+   "date": "2026-08-29",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 8898,
+    "clicks": 86,
+    "free_trials": 13
+   }
+  },
+  {
+   "date": "2026-08-29",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 8394,
+    "clicks": 100,
+    "free_trials": 1
+   }
+  },
+  {
+   "date": "2026-08-30",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 8368,
+    "clicks": 89,
+    "free_trials": 9
+   }
+  },
+  {
+   "date": "2026-08-30",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 8436,
+    "clicks": 98,
+    "free_trials": 6
+   }
+  },
+  {
+   "date": "2026-08-31",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 8576,
+    "clicks": 85,
+    "free_trials": 5
+   }
+  },
+  {
+   "date": "2026-08-31",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 8714,
+    "clicks": 116,
+    "free_trials": 6
+   }
+  },
+  {
+   "date": "2026-09-01",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 8462,
+    "clicks": 90,
+    "free_trials": 11
+   }
+  },
+  {
+   "date": "2026-09-01",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 8227,
+    "clicks": 84,
+    "free_trials": 6
+   }
+  },
+  {
+   "date": "2026-09-02",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 8103,
+    "clicks": 108,
+    "free_trials": 8
+   }
+  },
+  {
+   "date": "2026-09-02",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 9170,
+    "clicks": 125,
+    "free_trials": 7
+   }
+  },
+  {
+   "date": "2026-09-03",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 8859,
+    "clicks": 100,
+    "free_trials": 11
+   }
+  },
+  {
+   "date": "2026-09-03",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 7174,
+    "clicks": 97,
+    "free_trials": 5
+   }
+  },
+  {
+   "date": "2026-09-04",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 8975,
+    "clicks": 112,
+    "free_trials": 5
+   }
+  },
+  {
+   "date": "2026-09-04",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 8612,
+    "clicks": 102,
+    "free_trials": 4
+   }
+  },
+  {
+   "date": "2026-09-05",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 8643,
+    "clicks": 94,
+    "free_trials": 7
+   }
+  },
+  {
+   "date": "2026-09-05",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 9437,
+    "clicks": 117,
+    "free_trials": 6
+   }
+  },
+  {
+   "date": "2026-09-06",
+   "variant": "A",
+   "hook": "Save 5 hours of homework a week",
+   "metrics": {
+    "impressions": 8599,
+    "clicks": 80,
+    "free_trials": 7
+   }
+  },
+  {
+   "date": "2026-09-06",
+   "variant": "B",
+   "hook": "Go from a B to an A this semester",
+   "metrics": {
+    "impressions": 9040,
+    "clicks": 115,
+    "free_trials": 5
+   }
+  }
+ ]
+}

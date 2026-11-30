@@ -1,0 +1,841 @@
+{
+ "data": [
+  {
+   "id": "90042",
+   "post_id": "5007",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-11T00:21",
+   "message": "Does it actually improve test scores? Show the evidence"
+  },
+  {
+   "id": "90043",
+   "post_id": "5007",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-10T13:32",
+   "message": "Is it available in Spanish?"
+  },
+  {
+   "id": "90044",
+   "post_id": "5007",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-11T03:11",
+   "message": "This app is amazing, my grades improved"
+  },
+  {
+   "id": "90045",
+   "post_id": "5007",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-10T14:47",
+   "message": "The math input is buggy and slow"
+  },
+  {
+   "id": "90046",
+   "post_id": "5007",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-11T00:12",
+   "message": "App keeps crashing on Android"
+  },
+  {
+   "id": "90047",
+   "post_id": "5007",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-10T21:24",
+   "message": "Why is the annual plan so expensive?"
+  },
+  {
+   "id": "90048",
+   "post_id": "5007",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-10T18:38",
+   "message": "Did not help me much, the explanations are too long"
+  },
+  {
+   "id": "90049",
+   "post_id": "5007",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-10T19:13",
+   "message": "Deleting the app until you explain what you do with student data"
+  },
+  {
+   "id": "90050",
+   "post_id": "5008",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-15T01:45",
+   "message": "The math input is buggy and slow"
+  },
+  {
+   "id": "90051",
+   "post_id": "5008",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T23:47",
+   "message": "Isn't this just a cheating tool?"
+  },
+  {
+   "id": "90052",
+   "post_id": "5008",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-15T03:56",
+   "message": "App keeps crashing on Android"
+  },
+  {
+   "id": "90053",
+   "post_id": "5008",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T20:48",
+   "message": "Good that it refuses to just give answers"
+  },
+  {
+   "id": "90054",
+   "post_id": "5008",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T19:25",
+   "message": "Is there a family plan?"
+  },
+  {
+   "id": "90055",
+   "post_id": "5008",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T20:38",
+   "message": "The math input is buggy and slow"
+  },
+  {
+   "id": "90056",
+   "post_id": "5008",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T13:32",
+   "message": "Can schools get a group license?"
+  },
+  {
+   "id": "90057",
+   "post_id": "5008",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T20:04",
+   "message": "The math input is buggy and slow"
+  },
+  {
+   "id": "90058",
+   "post_id": "5009",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-13T07:39",
+   "message": "This app is amazing, my grades improved"
+  },
+  {
+   "id": "90059",
+   "post_id": "5009",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-13T03:49",
+   "message": "Can schools get a group license?"
+  },
+  {
+   "id": "90060",
+   "post_id": "5009",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-13T00:47",
+   "message": "Did not help me much, the explanations are too long"
+  },
+  {
+   "id": "90061",
+   "post_id": "5009",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-13T07:43",
+   "message": "Love how it explains instead of just giving answers"
+  },
+  {
+   "id": "90062",
+   "post_id": "5009",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-13T11:17",
+   "message": "Is it available in Spanish?"
+  },
+  {
+   "id": "90063",
+   "post_id": "5009",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-13T04:31",
+   "message": "Login is broken again"
+  },
+  {
+   "id": "90064",
+   "post_id": "5009",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-13T13:02",
+   "message": "Good that it refuses to just give answers"
+  },
+  {
+   "id": "90065",
+   "post_id": "5009",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-13T07:05",
+   "message": "Love how it explains instead of just giving answers"
+  },
+  {
+   "id": "90066",
+   "post_id": "5010",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T18:15",
+   "message": "My daughter loves it, great support team"
+  },
+  {
+   "id": "90067",
+   "post_id": "5010",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T21:33",
+   "message": "Too expensive for students"
+  },
+  {
+   "id": "90068",
+   "post_id": "5010",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-15T00:39",
+   "message": "Teachers will hate this, students will just copy"
+  },
+  {
+   "id": "90069",
+   "post_id": "5010",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T23:51",
+   "message": "Did not help me much, the explanations are too long"
+  },
+  {
+   "id": "90070",
+   "post_id": "5010",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-15T02:31",
+   "message": "My daughter loves it, great support team"
+  },
+  {
+   "id": "90071",
+   "post_id": "5010",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T15:10",
+   "message": "App keeps crashing on Android"
+  },
+  {
+   "id": "90072",
+   "post_id": "5010",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T13:39",
+   "message": "The math input is buggy and slow"
+  },
+  {
+   "id": "90073",
+   "post_id": "5010",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-14T23:17",
+   "message": "Love how it explains instead of just giving answers"
+  },
+  {
+   "id": "90074",
+   "post_id": "5011",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-12T07:24",
+   "message": "My daughter loves it, great support team"
+  },
+  {
+   "id": "90075",
+   "post_id": "5011",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-12T01:30",
+   "message": "My daughter loves it, great support team"
+  },
+  {
+   "id": "90076",
+   "post_id": "5011",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-11T20:01",
+   "message": "Too expensive for students"
+  },
+  {
+   "id": "90077",
+   "post_id": "5011",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-12T02:04",
+   "message": "Helped me pass my stats exam"
+  },
+  {
+   "id": "90078",
+   "post_id": "5011",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-12T05:57",
+   "message": "Good that it refuses to just give answers"
+  },
+  {
+   "id": "90079",
+   "post_id": "5011",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-12T05:54",
+   "message": "Did not help me much, the explanations are too long"
+  },
+  {
+   "id": "90080",
+   "post_id": "5011",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-12T00:28",
+   "message": "Does it actually improve test scores? Show the evidence"
+  },
+  {
+   "id": "90081",
+   "post_id": "5011",
+   "platform": "TikTok",
+   "audience": "Students",
+   "created_time": "2026-08-11T22:04",
+   "message": "Why is the annual plan so expensive?"
+  },
+  {
+   "id": "90606",
+   "post_id": "5080",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-11T05:35",
+   "message": "Good that it refuses to just give answers"
+  },
+  {
+   "id": "90607",
+   "post_id": "5080",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-11T05:03",
+   "message": "Login is broken again"
+  },
+  {
+   "id": "90608",
+   "post_id": "5080",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-10T22:22",
+   "message": "Love how it explains instead of just giving answers"
+  },
+  {
+   "id": "90609",
+   "post_id": "5080",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-11T09:15",
+   "message": "Best study tool I have used, worth it"
+  },
+  {
+   "id": "90610",
+   "post_id": "5080",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-11T06:02",
+   "message": "Too expensive for students"
+  },
+  {
+   "id": "90611",
+   "post_id": "5080",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-11T09:21",
+   "message": "Login is broken again"
+  },
+  {
+   "id": "90612",
+   "post_id": "5080",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-11T05:22",
+   "message": "Love how it explains instead of just giving answers"
+  },
+  {
+   "id": "90613",
+   "post_id": "5080",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-11T08:49",
+   "message": "Does it work for AP Biology?"
+  },
+  {
+   "id": "90614",
+   "post_id": "5081",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-16T21:04",
+   "message": "The math input is buggy and slow"
+  },
+  {
+   "id": "90615",
+   "post_id": "5081",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-17T03:35",
+   "message": "Best study tool I have used, worth it"
+  },
+  {
+   "id": "90616",
+   "post_id": "5081",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-16T19:17",
+   "message": "My daughter loves it, great support team"
+  },
+  {
+   "id": "90617",
+   "post_id": "5081",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-17T02:05",
+   "message": "The math input is buggy and slow"
+  },
+  {
+   "id": "90618",
+   "post_id": "5081",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-17T06:45",
+   "message": "Helped me pass my stats exam"
+  },
+  {
+   "id": "90619",
+   "post_id": "5081",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-17T05:00",
+   "message": "This app is amazing, my grades improved"
+  },
+  {
+   "id": "90620",
+   "post_id": "5081",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-16T20:03",
+   "message": "The math input is buggy and slow"
+  },
+  {
+   "id": "90621",
+   "post_id": "5081",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-17T00:51",
+   "message": "Good that it refuses to just give answers"
+  },
+  {
+   "id": "90622",
+   "post_id": "5082",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-16T18:21",
+   "message": "Love how it explains instead of just giving answers"
+  },
+  {
+   "id": "90623",
+   "post_id": "5082",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-16T21:49",
+   "message": "Best study tool I have used, worth it"
+  },
+  {
+   "id": "90624",
+   "post_id": "5082",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-16T20:44",
+   "message": "The discount is a great deal"
+  },
+  {
+   "id": "90625",
+   "post_id": "5082",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-17T04:48",
+   "message": "Best study tool I have used, worth it"
+  },
+  {
+   "id": "90626",
+   "post_id": "5082",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-17T01:32",
+   "message": "Who can see my child's data?"
+  },
+  {
+   "id": "90627",
+   "post_id": "5082",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-16T19:47",
+   "message": "Who can see my child's data?"
+  },
+  {
+   "id": "90628",
+   "post_id": "5082",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-16T17:03",
+   "message": "Too expensive for students"
+  },
+  {
+   "id": "90629",
+   "post_id": "5082",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-17T02:19",
+   "message": "Love how it explains instead of just giving answers"
+  },
+  {
+   "id": "90630",
+   "post_id": "5083",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-14T16:47",
+   "message": "Isn't this just a cheating tool?"
+  },
+  {
+   "id": "90631",
+   "post_id": "5083",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-15T02:18",
+   "message": "My daughter loves it, great support team"
+  },
+  {
+   "id": "90632",
+   "post_id": "5083",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-15T04:54",
+   "message": "Too expensive for students"
+  },
+  {
+   "id": "90633",
+   "post_id": "5083",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-15T02:50",
+   "message": "Did not help me much, the explanations are too long"
+  },
+  {
+   "id": "90634",
+   "post_id": "5083",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-14T18:00",
+   "message": "My daughter loves it, great support team"
+  },
+  {
+   "id": "90635",
+   "post_id": "5083",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-15T01:25",
+   "message": "Does it actually improve test scores? Show the evidence"
+  },
+  {
+   "id": "90636",
+   "post_id": "5083",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-15T03:40",
+   "message": "Best study tool I have used, worth it"
+  },
+  {
+   "id": "90637",
+   "post_id": "5083",
+   "platform": "Instagram",
+   "audience": "Students",
+   "created_time": "2026-08-15T03:46",
+   "message": "App keeps crashing on Android"
+  },
+  {
+   "id": "90638",
+   "post_id": "5084",
+   "platform": "Instagram",
+   "audience": "Parents",
+   "created_time": "2026-08-12T12:50",
+   "message": "My daughter loves it, great support team"
+  },
+  {
+   "id": "90639",
+   "post_id": "5084",
+   "platform": "Instagram",
+   "audience": "Parents",
+   "created_time": "2026-08-12T16:03",
+   "message": "Best study tool I have used, worth it"
+  },
+  {
+   "id": "90640",
+   "post_id": "5084",
+   "platform": "Instagram",
+   "audience": "Parents",
+   "created_time": "2026-08-12T17:27",
+   "message": "Teachers will hate this, students will just copy"
+  },
+  {
+   "id": "90641",
+   "post_id": "5085",
+   "platform": "Instagram",
+   "audience": "Parents",
+   "created_time": "2026-08-12T16:27",
+   "message": "Does it work for AP Biology?"
+  },
+  {
+   "id": "90642",
+   "post_id": "5085",
+   "platform": "Instagram",
+   "audience": "Parents",
+   "created_time": "2026-08-12T19:57",
+   "message": "Helped me pass my stats exam"
+  },
+  {
+   "id": "90643",
+   "post_id": "5085",
+   "platform": "Instagram",
+   "audience": "Parents",
+   "created_time": "2026-08-12T11:00",
+   "message": "Who can see my child's data?"
+  },
+  {
+   "id": "90644",
+   "post_id": "5086",
+   "platform": "Instagram",
+   "audience": "Parents",
+   "created_time": "2026-08-10T19:07",
+   "message": "Is there a family plan?"
+  },
+  {
+   "id": "90645",
+   "post_id": "5086",
+   "platform": "Instagram",
+   "audience": "Parents",
+   "created_time": "2026-08-10T23:54",
+   "message": "Best study tool I have used, worth it"
+  },
+  {
+   "id": "90646",
+   "post_id": "5086",
+   "platform": "Instagram",
+   "audience": "Parents",
+   "created_time": "2026-08-11T00:04",
+   "message": "Helped me pass my stats exam"
+  },
+  {
+   "id": "90647",
+   "post_id": "5086",
+   "platform": "Instagram",
+   "audience": "Parents",
+   "created_time": "2026-08-10T16:52",
+   "message": "Does it actually improve test scores? Show the evidence"
+  },
+  {
+   "id": "90648",
+   "post_id": "5086",
+   "platform": "Instagram",
+   "audience": "Parents",
+   "created_time": "2026-08-11T05:07",
+   "message": "The discount is a great deal"
+  },
+  {
+   "id": "91069",
+   "post_id": "5148",
+   "platform": "YouTube",
+   "audience": "Students",
+   "created_time": "2026-08-11T21:08",
+   "message": "Does it work for AP Biology?"
+  },
+  {
+   "id": "91070",
+   "post_id": "5148",
+   "platform": "YouTube",
+   "audience": "Students",
+   "created_time": "2026-08-12T07:18",
+   "message": "Is there a family plan?"
+  },
+  {
+   "id": "91071",
+   "post_id": "5148",
+   "platform": "YouTube",
+   "audience": "Students",
+   "created_time": "2026-08-12T11:49",
+   "message": "Does it actually improve test scores? Show the evidence"
+  },
+  {
+   "id": "91072",
+   "post_id": "5148",
+   "platform": "YouTube",
+   "audience": "Students",
+   "created_time": "2026-08-12T06:05",
+   "message": "App keeps crashing on Android"
+  },
+  {
+   "id": "91073",
+   "post_id": "5148",
+   "platform": "YouTube",
+   "audience": "Students",
+   "created_time": "2026-08-12T08:30",
+   "message": "Why is the annual plan so expensive?"
+  },
+  {
+   "id": "91074",
+   "post_id": "5148",
+   "platform": "YouTube",
+   "audience": "Students",
+   "created_time": "2026-08-12T05:31",
+   "message": "Love how it explains instead of just giving answers"
+  },
+  {
+   "id": "91075",
+   "post_id": "5148",
+   "platform": "YouTube",
+   "audience": "Students",
+   "created_time": "2026-08-12T02:34",
+   "message": "My daughter loves it, great support team"
+  },
+  {
+   "id": "91076",
+   "post_id": "5148",
+   "platform": "YouTube",
+   "audience": "Students",
+   "created_time": "2026-08-12T09:38",
+   "message": "Is there a family plan?"
+  },
+  {
+   "id": "91077",
+   "post_id": "5149",
+   "platform": "YouTube",
+   "audience": "Parents",
+   "created_time": "2026-08-15T17:32",
+   "message": "Best study tool I have used, worth it"
+  },
+  {
+   "id": "91078",
+   "post_id": "5149",
+   "platform": "YouTube",
+   "audience": "Parents",
+   "created_time": "2026-08-15T19:53",
+   "message": "Why is the annual plan so expensive?"
+  },
+  {
+   "id": "91079",
+   "post_id": "5149",
+   "platform": "YouTube",
+   "audience": "Parents",
+   "created_time": "2026-08-16T00:17",
+   "message": "Is there a family plan?"
+  },
+  {
+   "id": "91080",
+   "post_id": "5149",
+   "platform": "YouTube",
+   "audience": "Parents",
+   "created_time": "2026-08-15T18:38",
+   "message": "Best study tool I have used, worth it"
+  },
+  {
+   "id": "91081",
+   "post_id": "5149",
+   "platform": "YouTube",
+   "audience": "Parents",
+   "created_time": "2026-08-15T13:23",
+   "message": "Isn't this just a cheating tool?"
+  },
+  {
+   "id": "91082",
+   "post_id": "5149",
+   "platform": "YouTube",
+   "audience": "Parents",
+   "created_time": "2026-08-15T17:35",
+   "message": "Login is broken again"
+  },
+  {
+   "id": "91083",
+   "post_id": "5149",
+   "platform": "YouTube",
+   "audience": "Parents",
+   "created_time": "2026-08-16T01:08",
+   "message": "Isn't this just a cheating tool?"
+  },
+  {
+   "id": "91084",
+   "post_id": "5149",
+   "platform": "YouTube",
+   "audience": "Parents",
+   "created_time": "2026-08-15T22:10",
+   "message": "Isn't this just a cheating tool?"
+  },
+  {
+   "id": "91377",
+   "post_id": "5218",
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "created_time": "2026-08-11T09:00",
+   "message": "Good that it refuses to just give answers"
+  },
+  {
+   "id": "91378",
+   "post_id": "5219",
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "created_time": "2026-08-11T01:49",
+   "message": "Does it work for AP Biology?"
+  },
+  {
+   "id": "91379",
+   "post_id": "5219",
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "created_time": "2026-08-10T22:22",
+   "message": "Isn't this just a cheating tool?"
+  },
+  {
+   "id": "91380",
+   "post_id": "5220",
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "created_time": "2026-08-15T00:20",
+   "message": "Helped me pass my stats exam"
+  },
+  {
+   "id": "91381",
+   "post_id": "5222",
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "created_time": "2026-08-10T22:12",
+   "message": "Did not help me much, the explanations are too long"
+  }
+ ],
+ "paging": {
+  "week": 2,
+  "count": 104,
+  "next": "week-03.json"
+ }
+}

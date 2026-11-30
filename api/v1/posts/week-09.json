@@ -1,0 +1,1205 @@
+{
+ "data": [
+  {
+   "id": "5185",
+   "created_time": "2026-09-27T19:25",
+   "campaign_week": 8,
+   "platform": "YouTube",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "We gave 5 college creators Smiley for finals week"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1572,
+    "clicks": 9,
+    "likes": 65,
+    "comments": 7,
+    "shares": 11,
+    "video_views": 952
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1579
+   }
+  },
+  {
+   "id": "5262",
+   "created_time": "2026-09-28T08:41",
+   "campaign_week": 9,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "text",
+    "caption": "See how Smiley explains calculus step by step"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "27741",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 6440,
+    "clicks": 28,
+    "likes": 31,
+    "comments": 2,
+    "shares": 6,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 1
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "150000",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1827
+   }
+  },
+  {
+   "id": "5048",
+   "created_time": "2026-09-28T13:11",
+   "campaign_week": 9,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "video",
+    "caption": "60 seconds: Smiley turns your notes into a practice quiz"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "121653",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 108013,
+    "clicks": 1280,
+    "likes": 2391,
+    "comments": 203,
+    "shares": 413,
+    "video_views": 48944
+   },
+   "conversions": {
+    "free_trials": 89,
+    "paid_subscriptions": 4,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "38400",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4781
+   }
+  },
+  {
+   "id": "5052",
+   "created_time": "2026-09-28T16:49",
+   "campaign_week": 9,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "video",
+    "caption": "60 seconds: Smiley turns your notes into a practice quiz"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 2902,
+    "clicks": 18,
+    "likes": 113,
+    "comments": 10,
+    "shares": 33,
+    "video_views": 1867
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4781
+   }
+  },
+  {
+   "id": "5054",
+   "created_time": "2026-09-28T17:44",
+   "campaign_week": 9,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "We gave 5 college creators Smiley for finals week"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 2107,
+    "clicks": 24,
+    "likes": 195,
+    "comments": 24,
+    "shares": 41,
+    "video_views": 1377
+   },
+   "conversions": {
+    "free_trials": 2,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4781
+   }
+  },
+  {
+   "id": "5123",
+   "created_time": "2026-09-28T19:51",
+   "campaign_week": 9,
+   "platform": "Instagram",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Trust & privacy",
+    "format": "video",
+    "caption": "Your data is yours: how Smiley protects student privacy"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 3440,
+    "clicks": 15,
+    "likes": 155,
+    "comments": 13,
+    "shares": 30,
+    "video_views": 1966
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5700
+   }
+  },
+  {
+   "id": "5051",
+   "created_time": "2026-09-29T07:13",
+   "campaign_week": 9,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "POV: your AI tutor won't let you skip the hard part"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 3377,
+    "clicks": 37,
+    "likes": 226,
+    "comments": 24,
+    "shares": 65,
+    "video_views": 2334
+   },
+   "conversions": {
+    "free_trials": 3,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4781
+   }
+  },
+  {
+   "id": "5125",
+   "created_time": "2026-09-29T12:29",
+   "campaign_week": 9,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Trust & privacy",
+    "format": "carousel",
+    "caption": "We never train our AI on student work. Here is the proof."
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 5072,
+    "clicks": 21,
+    "likes": 153,
+    "comments": 15,
+    "shares": 31,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5700
+   }
+  },
+  {
+   "id": "5192",
+   "created_time": "2026-09-29T12:30",
+   "campaign_week": 9,
+   "platform": "YouTube",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "video",
+    "caption": "Free 14-day Pro trial ends Sunday"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1295,
+    "clicks": 8,
+    "likes": 27,
+    "comments": 2,
+    "shares": 6,
+    "video_views": 684
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1642
+   }
+  },
+  {
+   "id": "5188",
+   "created_time": "2026-09-29T16:36",
+   "campaign_week": 9,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "Creator challenge: study with me + Smiley"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "37201",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 26859,
+    "clicks": 224,
+    "likes": 432,
+    "comments": 42,
+    "shares": 92,
+    "video_views": 17980
+   },
+   "conversions": {
+    "free_trials": 21,
+    "paid_subscriptions": 1,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "9600",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1642
+   }
+  },
+  {
+   "id": "5190",
+   "created_time": "2026-09-29T19:47",
+   "campaign_week": 9,
+   "platform": "YouTube",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "POV: your AI tutor won't let you skip the hard part"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "28440",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 22529,
+    "clicks": 302,
+    "likes": 352,
+    "comments": 30,
+    "shares": 93,
+    "video_views": 13813
+   },
+   "conversions": {
+    "free_trials": 27,
+    "paid_subscriptions": 6,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "57600",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1642
+   }
+  },
+  {
+   "id": "5050",
+   "created_time": "2026-09-30T12:06",
+   "campaign_week": 9,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "video",
+    "caption": "60 seconds: Smiley turns your notes into a practice quiz"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "80915",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 74947,
+    "clicks": 746,
+    "likes": 1613,
+    "comments": 195,
+    "shares": 278,
+    "video_views": 46846
+   },
+   "conversions": {
+    "free_trials": 46,
+    "paid_subscriptions": 3,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "28800",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4781
+   }
+  },
+  {
+   "id": "5191",
+   "created_time": "2026-09-30T13:57",
+   "campaign_week": 9,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "video",
+    "caption": "Back-to-school: 30% off Smiley Pro annual"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 672,
+    "clicks": 4,
+    "likes": 16,
+    "comments": 1,
+    "shares": 3,
+    "video_views": 407
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1642
+   }
+  },
+  {
+   "id": "5189",
+   "created_time": "2026-09-30T17:00",
+   "campaign_week": 9,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "video",
+    "caption": "Student plan: first month $1"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "33834",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 26793,
+    "clicks": 264,
+    "likes": 219,
+    "comments": 21,
+    "shares": 61,
+    "video_views": 17822
+   },
+   "conversions": {
+    "free_trials": 26,
+    "paid_subscriptions": 1,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "9600",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1642
+   }
+  },
+  {
+   "id": "5053",
+   "created_time": "2026-09-30T20:47",
+   "campaign_week": 9,
+   "platform": "TikTok",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Trust & privacy",
+    "format": "video",
+    "caption": "We never train our AI on student work. Here is the proof."
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1752,
+    "clicks": 9,
+    "likes": 116,
+    "comments": 10,
+    "shares": 32,
+    "video_views": 1010
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4781
+   }
+  },
+  {
+   "id": "5122",
+   "created_time": "2026-09-30T22:43",
+   "campaign_week": 9,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Trust & privacy",
+    "format": "carousel",
+    "caption": "We never train our AI on student work. Here is the proof."
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 4640,
+    "clicks": 18,
+    "likes": 167,
+    "comments": 17,
+    "shares": 32,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5700
+   }
+  },
+  {
+   "id": "5267",
+   "created_time": "2026-10-01T13:48",
+   "campaign_week": 9,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "image",
+    "caption": "Student plan: first month $1"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 665,
+    "clicks": 1,
+    "likes": 6,
+    "comments": 0,
+    "shares": 3,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1827
+   }
+  },
+  {
+   "id": "5264",
+   "created_time": "2026-10-02T07:30",
+   "campaign_week": 9,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "How Maya went from cramming to confident with Smiley"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "26332",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 5384,
+    "clicks": 29,
+    "likes": 47,
+    "comments": 4,
+    "shares": 15,
+    "video_views": 2487
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 1
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "150000",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1827
+   }
+  },
+  {
+   "id": "5193",
+   "created_time": "2026-10-02T08:21",
+   "campaign_week": 9,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "video",
+    "caption": "Student plan: first month $1"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 324,
+    "clicks": 1,
+    "likes": 5,
+    "comments": 0,
+    "shares": 2,
+    "video_views": 196
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1642
+   }
+  },
+  {
+   "id": "5266",
+   "created_time": "2026-10-02T16:07",
+   "campaign_week": 9,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "A teacher on what changed after one semester with Smiley"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1188,
+    "clicks": 3,
+    "likes": 23,
+    "comments": 1,
+    "shares": 6,
+    "video_views": 727
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1827
+   }
+  },
+  {
+   "id": "5121",
+   "created_time": "2026-10-03T12:36",
+   "campaign_week": 9,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Trust & privacy",
+    "format": "image",
+    "caption": "Live Q&A with our Chief Privacy Officer"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "66822",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 68381,
+    "clicks": 550,
+    "likes": 661,
+    "comments": 62,
+    "shares": 149,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 29,
+    "paid_subscriptions": 7,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "67200",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5700
+   }
+  },
+  {
+   "id": "5049",
+   "created_time": "2026-10-04T20:08",
+   "campaign_week": 9,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "Creator challenge: study with me + Smiley"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "77432",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 58995,
+    "clicks": 941,
+    "likes": 2391,
+    "comments": 168,
+    "shares": 589,
+    "video_views": 36766
+   },
+   "conversions": {
+    "free_trials": 79,
+    "paid_subscriptions": 3,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "28800",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4781
+   }
+  },
+  {
+   "id": "5124",
+   "created_time": "2026-10-04T20:48",
+   "campaign_week": 9,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "carousel",
+    "caption": "Free 14-day Pro trial ends Sunday"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1577,
+    "clicks": 10,
+    "likes": 44,
+    "comments": 5,
+    "shares": 12,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5700
+   }
+  },
+  {
+   "id": "5265",
+   "created_time": "2026-10-04T21:00",
+   "campaign_week": 9,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Thought leadership",
+    "format": "carousel",
+    "caption": "Webinar: responsible AI tutoring in K-12"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 566,
+    "clicks": 1,
+    "likes": 7,
+    "comments": 0,
+    "shares": 3,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1827
+   }
+  },
+  {
+   "id": "5120",
+   "created_time": "2026-10-04T21:02",
+   "campaign_week": 9,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Trust & privacy",
+    "format": "image",
+    "caption": "Your data is yours: how Smiley protects student privacy"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "78900",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 71200,
+    "clicks": 660,
+    "likes": 662,
+    "comments": 78,
+    "shares": 168,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 37,
+    "paid_subscriptions": 8,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "76800",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5700
+   }
+  },
+  {
+   "id": "5263",
+   "created_time": "2026-10-04T21:22",
+   "campaign_week": 9,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "video",
+    "caption": "Student plan: first month $1"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "24535",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 4997,
+    "clicks": 19,
+    "likes": 34,
+    "comments": 1,
+    "shares": 9,
+    "video_views": 2400
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1827
+   }
+  }
+ ],
+ "paging": {
+  "week": 9,
+  "count": 26,
+  "next": "week-10.json"
+ }
+}

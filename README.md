@@ -16,15 +16,18 @@ campaign on TikTok, Instagram, YouTube and LinkedIn aimed at **students** (users
 B2B pipeline, a student-data privacy incident in week 7, diminishing returns from overspending, and an A/B test with
 a compliance catch. → [`data/README.md`](data/README.md)
 
+The demos form **one end-to-end pipeline**: students collect Smiley's data from a simulated ad-platform API
+(published on this site), clean it, analyze it, build a dashboard, automate a weekly report, and add AI features.
+
 ## Run everything in Google Colab (no installation)
 
 | # | Demo | Business question | AI API | Open |
 |---|---|---|---|---|
-| 1 | Prompt → tested code | Which channel is really paying off? | none | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/01_prompt_to_code.ipynb) |
-| 2 | Collect data from a real API | How do competitors post? | none | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/02_collect_data.ipynb) |
+| 1 | Collect the data from an API | What happened in our campaign? Get the data. | none | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/01_collect_data.ipynb) |
+| 2 | Prompt → tested code | Which channel is really paying off? | none | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/02_prompt_to_code.ipynb) |
 | 3 | Campaign dashboard | Where is the budget going, and is it working? | none | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/03_dashboard.ipynb) |
 | 4 | Weekly report + alerts | Are we on budget? What broke this week? | none | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/04_automation.ipynb) |
-| 5 | Sentiment & issue warning | Did the privacy rumour hurt us? | none | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/05_sentiment.ipynb) |
+| 5 | Sentiment & issue warning | Did the privacy rumor hurt us? | none | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/05_sentiment.ipynb) |
 | 6 | Ad copy & comment classification | Compliant copy per audience; what are people complaining about? | **Gemini (free)** | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/06_gemini_basics.ipynb) |
 | 7 | Campaign-strategy agent | How should we spend the next $20k? | **Claude** | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yixin-ylu/sam-vibe-coding/blob/main/notebooks/07_claude_agent.ipynb) |
 
@@ -37,7 +40,8 @@ Demos 1–5 need no account and no key. Demo 6 needs a free Gemini key; Demo 7 n
 git clone https://github.com/yixin-ylu/sam-vibe-coding.git
 cd sam-vibe-coding
 pip install -r requirements.txt          # Python 3.10+
-python demos/01_prompt_to_code/campaign_kpis.py
+python demos/01_collect_data/fetch_smiley.py      # collect (add --offline without internet)
+python demos/02_prompt_to_code/campaign_kpis.py
 streamlit run demos/03_dashboard/app.py
 ```
 
@@ -45,17 +49,18 @@ streamlit run demos/03_dashboard/app.py
 
 ```
 data/              the Smiley case: synthetic posts, comments, budget plan, A/B test (+ generator)
+api/v1/            the same data served as a simulated ad-platform API (built by data/build_api.py)
 demos/01..07/      demo programs, each with a README and the prompts used to build it
 notebooks/         one Colab notebook per demo
-exercises/         14-week exercise sequence with acceptance criteria
+exercises/         exercises for each building block, with acceptance criteria
 course-modules/    plug-in modules for other courses + "same recipe, other domains"
-templates/         prompt journal, peer-review rubric, user stories, portfolio README
+templates/         prompt journal (+ auto-logging kit), peer-review rubric, user stories, portfolio README
 .github/workflows/ GitHub Actions example that runs the weekly report in the cloud
 ```
 
 ## Data & responsible use
-All data in `data/` is **synthetic**, and Smiley is a fictional company. Demo 2 reads public posts from organisational
-accounts via Bluesky's public API. Do not collect personal data, and read each platform's developer terms before using its API.
+All data in `data/` is **synthetic**, and Smiley is a fictional company. Demo 1 collects it from a simulated API; its optional
+extension reads public posts from organizational accounts via Bluesky's public API. Do not collect personal data, and read each platform's developer terms before using its API.
 
 ## License
 Code: MIT. Teaching materials: CC BY 4.0. Please adapt them for your own courses.

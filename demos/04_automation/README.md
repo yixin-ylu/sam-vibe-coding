@@ -10,14 +10,17 @@
 
 ```bash
 python demos/04_automation/weekly_report.py --week 7    # privacy incident: parent conversion down 45%
-python demos/04_automation/weekly_report.py --week 10   # TikTok 60% over plan, CAC up 64%
+python demos/04_automation/weekly_report.py --week 9    # TikTok scaled up: 60% over plan, CAC up 102%
 ```
 
 ## Three ways to schedule it
 
+Each run first **collects the latest data** (Demo 1), then builds the report, so the pipeline is end to end:
+collect → clean → analyze → report.
+
 **macOS / Linux: cron** (every Monday at 8:00)
 ```
-0 8 * * 1  cd /path/to/sam-vibe-coding && python demos/04_automation/weekly_report.py
+0 8 * * 1  cd /path/to/sam-vibe-coding && python demos/01_collect_data/fetch_smiley.py && python demos/04_automation/weekly_report.py
 ```
 
 **Windows: Task Scheduler** (PowerShell, run once)
@@ -27,6 +30,6 @@ $t = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Monday -At 8am
 Register-ScheduledTask -TaskName "Smiley weekly report" -Action $a -Trigger $t
 ```
 
-**In the cloud: GitHub Actions.** See `.github/workflows/weekly-report.yml`. It is set to manual (`workflow_dispatch`)
+**In the cloud: GitHub Actions.** See `.github/workflows/weekly-report.yml`. It collects the data, then builds the report. It is set to manual (`workflow_dispatch`)
 so it never runs by surprise. Uncomment `schedule:` to run it every Monday. Put the Slack webhook in
 *Settings → Secrets → Actions* as `SLACK_WEBHOOK_URL`, never in code.

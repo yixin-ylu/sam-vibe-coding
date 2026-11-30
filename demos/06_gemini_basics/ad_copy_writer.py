@@ -36,7 +36,7 @@ AUDIENCE = {
     "Students": "high-school and college students; want to save time, feel less stressed, and actually "
                 "understand material; skeptical of anything that feels like an ad",
     "Parents": "parents of 13-18 year olds; care about results, value for money, and their child's data "
-               "privacy (a privacy rumour circulated in week 7 of the campaign)",
+               "privacy (a privacy rumor circulated in week 7 of the campaign)",
     "Educators": "teachers and school administrators; care about pedagogy (explain, don't just answer), "
                  "academic integrity, student data privacy (FERPA/COPPA), and easy classroom rollout",
 }

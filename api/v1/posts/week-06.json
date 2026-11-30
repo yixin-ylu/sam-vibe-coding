@@ -1,0 +1,975 @@
+{
+ "data": [
+  {
+   "id": "5241",
+   "created_time": "2026-09-06T22:52",
+   "campaign_week": 5,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Thought leadership",
+    "format": "image",
+    "caption": "AI should explain, not answer: our pedagogy principles"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 813,
+    "clicks": 2,
+    "likes": 8,
+    "comments": 0,
+    "shares": 3,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1655
+   }
+  },
+  {
+   "id": "5034",
+   "created_time": "2026-09-07T08:04",
+   "campaign_week": 6,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "A teacher on what changed after one semester with Smiley"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 2747,
+    "clicks": 16,
+    "likes": 157,
+    "comments": 17,
+    "shares": 21,
+    "video_views": 1510
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4014
+   }
+  },
+  {
+   "id": "5035",
+   "created_time": "2026-09-07T13:58",
+   "campaign_week": 6,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "video",
+    "caption": "See how Smiley explains calculus step by step"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 3007,
+    "clicks": 20,
+    "likes": 136,
+    "comments": 15,
+    "shares": 21,
+    "video_views": 1535
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4014
+   }
+  },
+  {
+   "id": "5244",
+   "created_time": "2026-09-08T21:38",
+   "campaign_week": 6,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "video",
+    "caption": "Free 14-day Pro trial ends Sunday"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "41518",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 8744,
+    "clicks": 36,
+    "likes": 63,
+    "comments": 5,
+    "shares": 10,
+    "video_views": 5037
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 1
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "150000",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1697
+   }
+  },
+  {
+   "id": "5245",
+   "created_time": "2026-09-09T08:46",
+   "campaign_week": 6,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "text",
+    "caption": "See how Smiley explains calculus step by step"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "36864",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 8025,
+    "clicks": 30,
+    "likes": 35,
+    "comments": 3,
+    "shares": 10,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 1
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "150000",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1697
+   }
+  },
+  {
+   "id": "5106",
+   "created_time": "2026-09-09T22:09",
+   "campaign_week": 6,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "image",
+    "caption": "How Maya went from cramming to confident with Smiley"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "83374",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 67932,
+    "clicks": 821,
+    "likes": 745,
+    "comments": 83,
+    "shares": 231,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 62,
+    "paid_subscriptions": 19,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "182400",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5216
+   }
+  },
+  {
+   "id": "5171",
+   "created_time": "2026-09-10T12:17",
+   "campaign_week": 6,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "A teacher on what changed after one semester with Smiley"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "42801",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 28886,
+    "clicks": 245,
+    "likes": 337,
+    "comments": 18,
+    "shares": 91,
+    "video_views": 16483
+   },
+   "conversions": {
+    "free_trials": 24,
+    "paid_subscriptions": 2,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "19200",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1459
+   }
+  },
+  {
+   "id": "5105",
+   "created_time": "2026-09-10T13:43",
+   "campaign_week": 6,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "video",
+    "caption": "Stuck at 11pm? Ask Smiley, your AI study partner"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "72812",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 68397,
+    "clicks": 625,
+    "likes": 948,
+    "comments": 80,
+    "shares": 183,
+    "video_views": 36882
+   },
+   "conversions": {
+    "free_trials": 38,
+    "paid_subscriptions": 9,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "86400",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5216
+   }
+  },
+  {
+   "id": "5174",
+   "created_time": "2026-09-11T07:23",
+   "campaign_week": 6,
+   "platform": "YouTube",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "video",
+    "caption": "See how Smiley explains calculus step by step"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 430,
+    "clicks": 2,
+    "likes": 8,
+    "comments": 0,
+    "shares": 2,
+    "video_views": 224
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1459
+   }
+  },
+  {
+   "id": "5032",
+   "created_time": "2026-09-11T13:11",
+   "campaign_week": 6,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "We gave 5 college creators Smiley for finals week"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "75769",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 79882,
+    "clicks": 1634,
+    "likes": 3187,
+    "comments": 323,
+    "shares": 753,
+    "video_views": 41655
+   },
+   "conversions": {
+    "free_trials": 135,
+    "paid_subscriptions": 8,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "76800",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4014
+   }
+  },
+  {
+   "id": "5247",
+   "created_time": "2026-09-11T17:15",
+   "campaign_week": 6,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Thought leadership",
+    "format": "video",
+    "caption": "AI should explain, not answer: our pedagogy principles"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 625,
+    "clicks": 2,
+    "likes": 8,
+    "comments": 0,
+    "shares": 3,
+    "video_views": 398
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1697
+   }
+  },
+  {
+   "id": "5109",
+   "created_time": "2026-09-11T19:16",
+   "campaign_week": 6,
+   "platform": "Instagram",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "carousel",
+    "caption": "Stuck at 11pm? Ask Smiley, your AI study partner"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 2964,
+    "clicks": 16,
+    "likes": 114,
+    "comments": 9,
+    "shares": 22,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5216
+   }
+  },
+  {
+   "id": "5246",
+   "created_time": "2026-09-11T19:19",
+   "campaign_week": 6,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "image",
+    "caption": "A teacher on what changed after one semester with Smiley"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 2066,
+    "clicks": 7,
+    "likes": 39,
+    "comments": 2,
+    "shares": 11,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1697
+   }
+  },
+  {
+   "id": "5248",
+   "created_time": "2026-09-11T19:46",
+   "campaign_week": 6,
+   "platform": "LinkedIn",
+   "audience": "Educators",
+   "creative": {
+    "pillar": "Thought leadership",
+    "format": "image",
+    "caption": "What 2,000 teachers told us about AI in the classroom"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 470,
+    "clicks": 1,
+    "likes": 6,
+    "comments": 0,
+    "shares": 2,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1697
+   }
+  },
+  {
+   "id": "5172",
+   "created_time": "2026-09-11T21:51",
+   "campaign_week": 6,
+   "platform": "YouTube",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "video",
+    "caption": "60 seconds: Smiley turns your notes into a practice quiz"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "51357",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 37410,
+    "clicks": 352,
+    "likes": 381,
+    "comments": 45,
+    "shares": 47,
+    "video_views": 23654
+   },
+   "conversions": {
+    "free_trials": 36,
+    "paid_subscriptions": 9,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "86400",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1459
+   }
+  },
+  {
+   "id": "5031",
+   "created_time": "2026-09-11T22:27",
+   "campaign_week": 6,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "video",
+    "caption": "The 25-minute study method that actually works"
+   },
+   "buying_type": "PAID",
+   "spend": {
+    "amount": "88170",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 93597,
+    "clicks": 1088,
+    "likes": 2805,
+    "comments": 302,
+    "shares": 802,
+    "video_views": 60035
+   },
+   "conversions": {
+    "free_trials": 57,
+    "paid_subscriptions": 2,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "19200",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4014
+   }
+  },
+  {
+   "id": "5107",
+   "created_time": "2026-09-12T08:43",
+   "campaign_week": 6,
+   "platform": "Instagram",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Promo/discount",
+    "format": "image",
+    "caption": "Back-to-school: 30% off Smiley Pro annual"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1995,
+    "clicks": 15,
+    "likes": 22,
+    "comments": 2,
+    "shares": 8,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5216
+   }
+  },
+  {
+   "id": "5108",
+   "created_time": "2026-09-12T13:31",
+   "campaign_week": 6,
+   "platform": "Instagram",
+   "audience": "Parents",
+   "creative": {
+    "pillar": "Product demo",
+    "format": "image",
+    "caption": "Stuck at 11pm? Ask Smiley, your AI study partner"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 4088,
+    "clicks": 19,
+    "likes": 97,
+    "comments": 6,
+    "shares": 18,
+    "video_views": 0
+   },
+   "conversions": {
+    "free_trials": 1,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 5216
+   }
+  },
+  {
+   "id": "5175",
+   "created_time": "2026-09-12T22:44",
+   "campaign_week": 6,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Study tips",
+    "format": "video",
+    "caption": "How to turn a syllabus into a weekly plan"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 1538,
+    "clicks": 5,
+    "likes": 53,
+    "comments": 7,
+    "shares": 14,
+    "video_views": 1039
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1459
+   }
+  },
+  {
+   "id": "5033",
+   "created_time": "2026-09-12T22:51",
+   "campaign_week": 6,
+   "platform": "TikTok",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Creator/UGC",
+    "format": "video",
+    "caption": "POV: your AI tutor won't let you skip the hard part"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 3781,
+    "clicks": 43,
+    "likes": 379,
+    "comments": 27,
+    "shares": 121,
+    "video_views": 2459
+   },
+   "conversions": {
+    "free_trials": 3,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 4014
+   }
+  },
+  {
+   "id": "5173",
+   "created_time": "2026-09-13T07:58",
+   "campaign_week": 6,
+   "platform": "YouTube",
+   "audience": "Students",
+   "creative": {
+    "pillar": "Testimonial",
+    "format": "video",
+    "caption": "A teacher on what changed after one semester with Smiley"
+   },
+   "buying_type": "ORGANIC",
+   "spend": {
+    "amount": "0",
+    "currency": "USD",
+    "unit": "cents"
+   },
+   "metrics": {
+    "impressions": 817,
+    "clicks": 4,
+    "likes": 15,
+    "comments": 1,
+    "shares": 5,
+    "video_views": 563
+   },
+   "conversions": {
+    "free_trials": 0,
+    "paid_subscriptions": 0,
+    "school_demo_requests": 0
+   },
+   "value": {
+    "revenue": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    },
+    "pipeline": {
+     "amount": "0",
+     "currency": "USD",
+     "unit": "cents"
+    }
+   },
+   "account": {
+    "followers": 1459
+   }
+  }
+ ],
+ "paging": {
+  "week": 6,
+  "count": 21,
+  "next": "week-07.json"
+ }
+}

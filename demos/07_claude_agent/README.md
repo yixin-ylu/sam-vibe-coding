@@ -10,7 +10,7 @@ until it can write a memo to the CMO.
               ─► channel_economics()            ─► CPA vs CAC vs pipeline
               ─► spend_response("TikTok")       ─► diminishing returns after week 9
               ─► weekly_trend("trials_per_1k_clicks", segment="Parents") ─► week-7 drop
-              ─► comment_topics_by_week() / sample_comments(7) ─► privacy rumour
+              ─► comment_topics_by_week() / sample_comments(7) ─► privacy rumor
               ─► ab_test_results()              ─► z-tests: B wins CTR, A wins trials/click
               ─► memo + budget table  (reports/strategy_memo.md)
 ```
