@@ -104,7 +104,7 @@ Run the app through the Colab tunnel cell, then deploy it to Streamlit Community
 Add a rule to `weekly_report.py`: *"alert when a channel's CPM rises more than 20% while its spend is above plan"* (a saturation signal).
 - ✅ The rule fires for TikTok in week 9 or 10. ✅ A unit test with fake data.
 
-**Exercise 6.1: Copy test** (Gemini, free)
+**Exercise 6.1 (optional): Copy test** (Gemini, free)
 Generate copy for all 3 audiences × 2 platforms with `ad_copy_writer.py`. Score each ad yourself (1–5) on
 fit with the audience, platform rules, and compliance.
 - ✅ Score table. ✅ Did the model's self-check miss a violation you caught?
