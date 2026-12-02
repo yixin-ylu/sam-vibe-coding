@@ -1,11 +1,17 @@
 # Demo 6: AI features with Google Gemini (free tier)
 
-Two **simple** AI features built on the Smiley case:
+The main demo is the **comment sorter**; the ad-copy writer is an optional extra.
 
 | Script | What it shows |
 |---|---|
-| `ad_copy_writer.py` | A **creative brief as a prompt template**: audience insight × platform rules × compliance rules → 3 ad variants, then a second call in which the model audits its own drafts. Discussion: why does a human still sign off? |
-| `classify_comments.py` | **Structured output**: the model returns JSON matching a schema (sentiment, issue topic, needs_reply) that goes straight into pandas, then is compared with Demo 5's VADER/keyword rules |
+| `classify_comments.py` (main) | **Structured output**: the model returns JSON matching a schema (sentiment, issue topic, needs_reply) that goes straight into pandas, then is compared with Demo 5's VADER/keyword rules |
+| `ad_copy_writer.py` (optional) | A **creative brief as a prompt template**: audience insight × platform rules × compliance rules → 3 ad variants, then a second call in which the model audits its own drafts. Discussion: why does a human still sign off? |
+
+**About the ad-copy writer.** It is not part of the analysis pipeline and uses **no campaign data**: the brief
+is written in the code, and the output is draft copy for the *next* round of ads. It is **not an A/B test**:
+the 3 drafts are options to choose from, and testing them would need a new experiment (random assignment and
+fresh data). The case's A/B test is `data/ab_test.csv`, a 14-day TikTok test Smiley already ran; it comes with
+the API data (Demo 1) and is analyzed in Demo 7.
 
 ## Setup (free, no credit card)
 1. Create a key at <https://aistudio.google.com/apikey>.

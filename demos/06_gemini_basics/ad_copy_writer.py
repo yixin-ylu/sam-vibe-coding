@@ -7,6 +7,11 @@ rules, and compliance rules (no unsubstantiated efficacy claims, which the FTC
 treats as deceptive advertising; no targeting of children under 13). A second
 call asks the model to audit its own drafts against those rules.
 
+Optional extra, not part of the analysis pipeline: this script uses no campaign data (the
+brief is written below) and produces draft copy for the next round of ads. It is not an
+A/B test; testing the drafts would need a new experiment with random assignment and fresh
+data. The case's A/B test (data/ab_test.csv) comes with the API data and is analyzed in Demo 7.
+
 Get a free key at https://aistudio.google.com/apikey and store it as GEMINI_API_KEY
 (in Colab: Secrets panel → GEMINI_API_KEY).
 
