@@ -34,6 +34,8 @@ The demos form **one end-to-end pipeline**: students collect Smiley's data from 
 Demos 1–5 need no account and no key. Demo 6 needs a free Gemini key; Demo 7 needs a Claude key
 (about $0.15–$0.60 per run). Keys go in Colab's 🔑 **Secrets** panel, never in code.
 
+**One demo at a time.** Colab limits how many sessions you can run at once, and closing the tab does not end one. Each notebook ends with a cell that shuts its session down; run it when you finish a demo. If Colab still says you have too many sessions, use **Runtime → Manage sessions → Terminate**.
+
 ## Or run locally
 
 ```bash

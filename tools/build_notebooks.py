@@ -33,6 +33,24 @@ CASE = ("> **Case: Smiley** (fictional) is an AI-tutoring startup running *Learn
 KEY_HELP = """**API keys: never paste them into code.** In Colab, click the 🔑 **Secrets** icon in the left
 sidebar, add a secret named `{name}`, and switch on *Notebook access*. Get a key here: {url}"""
 
+# Appended to every notebook: Colab limits how many sessions run at once, and closing the tab does not end one.
+FINISH_MD = ("## ⏹ Done with this demo? Free your Colab session\n"
+             "Colab limits how many sessions you can run at once, and **closing the browser tab does not end a "
+             "session**. Run the cell below when you finish, so the next demo starts without a "
+             "*“too many sessions”* message.\n\n"
+             "Nothing is lost: the next notebook downloads the course files again, and your 🔑 Secrets stay in your "
+             "account. Only run it when you are done here, because anything you created in this session is deleted.\n\n"
+             "*Still stuck?* **Runtime → Manage sessions** lists all your open sessions; click **Terminate** on the "
+             "ones you no longer need.")
+FINISH = """# ⏹ Run this when you are done: it ends this Colab session and frees it for the next demo
+try:
+    from google.colab import runtime
+except ImportError:
+    print("Not running in Colab: nothing to shut down.")
+else:
+    print("Ending this Colab session. You can close the tab.")
+    runtime.unassign()"""
+
 NOTEBOOKS = {
     "01_collect_data.ipynb": [
         ("md", "# Demo 1: collect Smiley's campaign data from an API\n{badge}\n\n" + CASE + "\n\n"
@@ -195,7 +213,7 @@ def main() -> None:
         nb.metadata = {"colab": {"provenance": []},
                        "kernelspec": {"name": "python3", "display_name": "Python 3"},
                        "language_info": {"name": "python"}}
-        for kind, src in cells:
+        for kind, src in [*cells, ("md", FINISH_MD), ("code", FINISH)]:
             src = src.replace("{badge}", badge(name))
             nb.cells.append(nbf.v4.new_markdown_cell(src) if kind == "md" else nbf.v4.new_code_cell(src))
         nbf.write(nb, OUT / name)
