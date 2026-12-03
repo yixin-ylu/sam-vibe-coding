@@ -1,4 +1,4 @@
-"""Demo 6a: audience-specific ad copy with brand and compliance guardrails (Gemini, free tier).
+"""Demo 6 (optional extra): audience-specific ad copy with brand and compliance guardrails (Gemini, free tier).
 
 Smiley sells to three audiences with different motivations: students (save time,
 less stress), parents (results, safety, value) and educators (pedagogy, privacy,

@@ -139,11 +139,21 @@ def to_html(md: str) -> str:
             body.append(f"<p>{line[2:]}</p>")
         elif line.strip():
             body.append(f"<p><em>{line.strip('_')}</em></p>")
-    css = ("body{font-family:Segoe UI,Arial,sans-serif;max-width:900px;margin:2rem auto;color:#222}"
-           "h1,h2{color:#005581}table{border-collapse:collapse;width:100%}"
-           "th{background:#005581;color:#fff}td,th{padding:6px 10px;border-bottom:1px solid #ddd;"
-           "text-align:right}td:first-child,th:first-child{text-align:left}")
-    return f"<!doctype html><meta charset='utf-8'><title>Smiley weekly report</title><style>{css}</style>" + "\n".join(body)
+    # Every rule is scoped to .smiley-report and sets its own background and text color, so the report
+    # stays readable when shown inside a notebook (e.g. Colab's dark theme) and doesn't restyle the notebook.
+    r = ".smiley-report"
+    css = (f"{r}{{font-family:Segoe UI,Arial,sans-serif;max-width:900px;margin:1rem auto;padding:1rem 1.5rem;"
+           f"background:#ffffff;color:#222222;color-scheme:light;border-radius:6px}}"
+           f"{r} h1,{r} h2{{color:#005581;background:transparent}}"
+           f"{r} p,{r} em{{color:#222222}}"
+           f"{r} table{{border-collapse:collapse;width:100%;background:#ffffff}}"
+           f"{r} th{{background:#005581;color:#ffffff}}"
+           f"{r} td{{background:#ffffff;color:#222222}}"
+           f"{r} tr:nth-child(odd) td{{background:#f3f6f9}}"
+           f"{r} td,{r} th{{padding:6px 10px;border-bottom:1px solid #dddddd;text-align:right}}"
+           f"{r} td:first-child,{r} th:first-child{{text-align:left}}")
+    return (f"<!doctype html><meta charset='utf-8'><title>Smiley weekly report</title><style>{css}</style>"
+            f"<div class='smiley-report'>\n" + "\n".join(body) + "\n</div>")
 
 
 def notify_slack(alerts: list[str]) -> None:

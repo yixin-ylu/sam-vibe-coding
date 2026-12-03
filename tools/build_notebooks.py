@@ -47,9 +47,15 @@ NOTEBOOKS = {
                  "print(json.dumps(page['data'][0], indent=1))\nprint('next page:', page['paging']['next'])"),
         ("md", "**Discuss:** which fields need cleaning before analysis? (Hint: `spend`, `buying_type`, nested `metrics`.)"),
         ("md", "## Collect all 12 weeks"),
-        ("code", "!python demos/01_collect_data/fetch_smiley.py"),
-        ("md", "No internet, or the site is down? Add `--offline` to read the copy of the API in the repository. "
-               "`--through-week 7` collects only the data available by week 7."),
+        ("code", "!python demos/01_collect_data/fetch_smiley.py\n\n"
+                 "# Variations: add the option to the end of the line above, or run one of these instead\n"
+                 "# !python demos/01_collect_data/fetch_smiley.py --offline          # no internet: read the API copy in this repository\n"
+                 "# !python demos/01_collect_data/fetch_smiley.py --through-week 7 --out data/week7   # only the data available by week 7"),
+        ("md", "**Variations** (edit the command in the cell above, then run it again):\n"
+               "- **No internet, or the site is down?** Add `--offline` at the end of the command: `fetch_smiley.py --offline` "
+               "reads the copy of the API stored in the repository.\n"
+               "- **Only the data available by week 7?** Add `--through-week 7 --out data/week7`. The `--out` folder keeps the "
+               "full 12-week files in `data/` intact; without it, the check below and Demos 2–7 would see only 7 weeks."),
         ("md", "## Check the collection: never trust data you have not checked"),
         ("code", "import pandas as pd\ndf = pd.read_csv('data/campaign_posts.csv')\n"
                  "print(len(df), 'posts;', df.post_id.duplicated().sum(), 'duplicate ids')\n"
@@ -120,20 +126,30 @@ NOTEBOOKS = {
                "Demo 6 repeats the job with an LLM."),
         ("code", SETUP),
         ("code", "!python demos/05_sentiment/sentiment.py"),
-        ("code", "import pandas as pd, plotly.express as px\nw = pd.read_csv('reports/weekly_sentiment.csv', index_col=0)\n"
-                 "px.line(w[['Students','Parents','Educators']], markers=True, title='Net sentiment by segment',\n"
-                 "        labels={'value': 'net sentiment', 'index': 'week'}).show()"),
+        ("code", "import pandas as pd, plotly.graph_objects as go\n"
+                 "w = pd.read_csv('reports/weekly_sentiment.csv', index_col=0)\n"
+                 "# Color-blind-friendly colors, plus a different line style and marker shape for each segment\n"
+                 "style = {'Students': ('#2a78d6', 'solid', 'circle'), 'Parents': ('#eb6834', 'dash', 'diamond'),\n"
+                 "         'Educators': ('#1baf7a', 'dot', 'square')}\n"
+                 "fig = go.Figure()\n"
+                 "for seg, (color, dash, symbol) in style.items():\n"
+                 "    fig.add_trace(go.Scatter(x=w.index, y=w[seg], name=seg, mode='lines+markers',\n"
+                 "                             line=dict(color=color, dash=dash, width=2.5),\n"
+                 "                             marker=dict(color=color, symbol=symbol, size=9, line=dict(width=1, color='white'))))\n"
+                 "fig.add_hline(y=0, line_color='gray', line_width=1)\n"
+                 "fig.update_layout(title='Net sentiment by segment (below 0 = more negative than positive)',\n"
+                 "                  xaxis_title='campaign week', yaxis_title='net sentiment', template='plotly_white')\n"
+                 "fig.show()"),
     ],
     "06_gemini_basics.ipynb": [
         ("md", "# Demo 6: AI features with Google Gemini (free tier)\n{badge}\n\n" + CASE + "\n\n"
-               "Two simple uses of an LLM API: **generating** compliant ad copy for each audience, and "
-               "**classifying** comments into structured data for the community team."),
+               "**Main demo:** the comment sorter. Gemini labels every comment (sentiment, topic, needs a reply) in a "
+               "fixed JSON format that goes straight into pandas, and we compare its labels with Demo 5's rules.\n\n"
+               "**Optional extra:** an ad-copy writer at the end of the notebook. It is not part of the analysis pipeline "
+               "and does not use the campaign data."),
         ("md", KEY_HELP.format(name="GEMINI_API_KEY", url="https://aistudio.google.com/apikey")),
         ("code", SETUP),
-        ("md", "## 6a: audience-specific ad copy + compliance self-check"),
-        ("code", "!python demos/06_gemini_basics/ad_copy_writer.py --segment Parents --platform Instagram"),
-        ("code", "!python demos/06_gemini_basics/ad_copy_writer.py --segment Educators --platform LinkedIn"),
-        ("md", "## 6b: classify comments → JSON → pandas (crisis week)"),
+        ("md", "## Comment sorter: classify comments into JSON (crisis week)"),
         ("code", "!python demos/06_gemini_basics/classify_comments.py --week 7"),
         ("md", "## Try your own prompt\nDraft a 3-sentence holding statement the brand could post in week 7. "
                "Then critique it: is every claim approved?"),
@@ -143,6 +159,16 @@ NOTEBOOKS = {
                  "          'that it trains its AI on student homework. Approved fact: Smiley does not use student work to train its AI. '\n"
                  "          'Tone: calm, transparent, no defensiveness. Offer a live Q&A with the Chief Privacy Officer.')\n"
                  "print(client.models.generate_content(model=os.environ.get('GEMINI_MODEL', 'gemini-flash-latest'), contents=prompt).text)"),
+        ("md", "## Optional: ad-copy writer\n"
+               "A separate, simpler use of generative AI, not part of the analysis pipeline. It uses **no campaign data**: "
+               "it turns a creative brief written in the code (audience, platform style, compliance rules such as "
+               "\"never promise better grades\") into 3 draft ads for the *next* round of the campaign, then asks Gemini to check "
+               "its own drafts against the rules. A person still signs off.\n\n"
+               "**This is not an A/B test.** The 3 drafts are options to choose from. Testing them would need a new experiment "
+               "(random assignment and fresh data). The A/B test in the case is a different thing: `data/ab_test.csv`, a 14-day "
+               "TikTok test Smiley already ran, which came with the API data in Demo 1 and is analyzed in Demo 7."),
+        ("code", "!python demos/06_gemini_basics/ad_copy_writer.py --segment Parents --platform Instagram"),
+        ("code", "!python demos/06_gemini_basics/ad_copy_writer.py --segment Educators --platform LinkedIn"),
     ],
     "07_claude_agent.ipynb": [
         ("md", "# Demo 7: a campaign-strategy agent with the Claude API\n{badge}\n\n" + CASE + "\n\n"

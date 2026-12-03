@@ -6,7 +6,7 @@ with keyword rules, and flags weeks where sentiment drops sharply. In this datas
 that is week 7, when a viral post alleged Smiley trained its AI on student data.
 
 Engine: VADER (pip install vaderSentiment) if installed, otherwise a transparent
-word list, so the demo always runs. Demo 6b repeats the job with an LLM; comparing
+word list, so the demo always runs. Demo 6 (the comment sorter) repeats the job with an LLM; comparing
 the two approaches is Exercise 6.2.
 
 Usage:

@@ -1,4 +1,4 @@
-"""Demo 6b: classifying campaign comments with an LLM into structured (JSON) data.
+"""Demo 6 (main demo, the comment sorter): classifying campaign comments with an LLM into structured (JSON) data.
 
 Gemini (free tier) labels each unique comment with sentiment, an issue topic, and
 whether it needs a reply from the brand, returning JSON that matches a schema, so

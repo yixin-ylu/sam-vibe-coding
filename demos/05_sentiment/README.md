@@ -11,7 +11,7 @@ python demos/05_sentiment/sentiment.py
   rumor that Smiley trains its AI on student homework.
 
 **Discussion:** rules and lexicons are cheap, fast and explainable, but they miss context. VADER, for instance,
-scores *"Deleting the app until you explain what you do with student data"* as neutral. Demo 6b gives the same job
+scores *"Deleting the app until you explain what you do with student data"* as neutral. Demo 6 (the comment sorter) gives the same job
 to an LLM. Compare them in Exercise 6.2.
 
 VADER is a deliberately simple baseline: a fixed word list with hand-set scores, so common comments such as
