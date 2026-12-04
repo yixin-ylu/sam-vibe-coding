@@ -1,6 +1,8 @@
 """Find an API key without ever writing it into code.
 
 Order: environment variable, then Colab Secrets (the key icon in Colab's left sidebar).
+Colab Secrets can only be read inside the notebook itself, not by a program started with `!python ...`,
+so the notebooks have a 🔑 cell that copies the key into an environment variable first.
 """
 import os
 
@@ -25,7 +27,8 @@ def require_key(name: str, where: str) -> str:
         raise SystemExit(
             f"\n{name} not found.\n"
             f"  • Colab: click the key icon (Secrets) in the left sidebar, add {name}, "
-            f"toggle 'Notebook access' on.\n"
+            f"toggle 'Notebook access' on,\n"
+            f"    then run the notebook's 🔑 cell (just below the setup cell) before this one.\n"
             f"  • Laptop: set an environment variable, e.g.  export {name}=...\n"
             f"  Get a key at: {where}\n")
     return key

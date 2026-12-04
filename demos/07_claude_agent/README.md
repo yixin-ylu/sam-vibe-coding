@@ -20,7 +20,8 @@ extend it with their own tool (7.2), and redo the A/B analysis by hand (7.3).
 
 ## Setup
 1. Create a key at <https://platform.claude.com> and add a small prepaid credit (e.g. $5).
-2. **Colab:** 🔑 Secrets → add `ANTHROPIC_API_KEY` → turn on *Notebook access*.
+2. **Colab:** 🔑 Secrets → add `ANTHROPIC_API_KEY` → turn on *Notebook access* → in the notebook, run the setup
+   cell and then the 🔑 cell (programs started with `!python` can't read Secrets on their own).
 3. Run `notebooks/07_claude_agent.ipynb`, or:
 ```bash
 python demos/07_claude_agent/strategist_agent.py

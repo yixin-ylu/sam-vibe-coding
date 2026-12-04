@@ -31,7 +31,27 @@ CASE = ("> **Case: Smiley** (fictional) is an AI-tutoring startup running *Learn
         "(users), **parents** (payers) and **educators** (B2B school licenses). All data is synthetic.")
 
 KEY_HELP = """**API keys: never paste them into code.** In Colab, click the 🔑 **Secrets** icon in the left
-sidebar, add a secret named `{name}`, and switch on *Notebook access*. Get a key here: {url}"""
+sidebar, add a secret named `{name}`, and switch on *Notebook access*. Get a key here: {url}
+
+Then run the setup cell and the 🔑 cell below it. The demo programs run as separate programs (`!python ...`),
+which cannot read Colab Secrets themselves; the 🔑 cell passes your key to them."""
+
+# Colab Secrets can only be read inside the notebook (userdata.get asks the browser), not by a `!python` program.
+# This cell copies the key into an environment variable, which every `!python` program inherits.
+LOAD_KEY = """# 🔑 Run this second: passes your key from Colab Secrets to the demo programs (never prints it)
+import os
+try:
+    from google.colab import userdata
+except ImportError:
+    print("{name} found ✔" if os.environ.get("{name}") else "Not in Colab: set {name} as an environment variable.")
+else:
+    try:
+        os.environ["{name}"] = userdata.get("{name}")
+        print("{name} loaded ✔")
+    except userdata.SecretNotFoundError:
+        print("✘ No secret named {name}. Add it in the 🔑 Secrets panel (the name must match exactly).")
+    except userdata.NotebookAccessError:
+        print("✘ {name} exists, but Notebook access is off for THIS notebook. Switch it on, then re-run this cell.")"""
 
 # Appended to every notebook: Colab limits how many sessions run at once, and closing the tab does not end one.
 FINISH_MD = ("## ⏹ Done with this demo? Free your Colab session\n"
@@ -176,6 +196,7 @@ NOTEBOOKS = {
                "and does not use the campaign data."),
         ("md", KEY_HELP.format(name="GEMINI_API_KEY", url="https://aistudio.google.com/apikey")),
         ("code", SETUP),
+        ("code", LOAD_KEY.replace("{name}", "GEMINI_API_KEY")),
         ("md", "## Comment sorter: classify comments into JSON (crisis week)"),
         ("code", "!python demos/06_gemini_basics/classify_comments.py --week 7"),
         ("md", "## Try your own prompt\nDraft a 3-sentence holding statement the brand could post in week 7. "
@@ -205,6 +226,7 @@ NOTEBOOKS = {
                "$0.15–$0.60; the exact cost is printed at the end."),
         ("md", KEY_HELP.format(name="ANTHROPIC_API_KEY", url="https://platform.claude.com")),
         ("code", SETUP),
+        ("code", LOAD_KEY.replace("{name}", "ANTHROPIC_API_KEY")),
         ("code", "!python demos/07_claude_agent/strategist_agent.py"),
         ("code", "from IPython.display import Markdown\nMarkdown(open('reports/strategy_memo.md', encoding='utf-8').read())"),
         ("md", "## Your turn (Exercise 7.1)\nVerify **three numbers** in the memo against the dashboard (Demo 3) or "

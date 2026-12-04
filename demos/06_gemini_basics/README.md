@@ -15,7 +15,8 @@ the API data (Demo 1) and is analyzed in Demo 7.
 
 ## Setup (free, no credit card)
 1. Create a key at <https://aistudio.google.com/apikey>.
-2. **Colab:** 🔑 Secrets → add `GEMINI_API_KEY` → turn on *Notebook access*.
+2. **Colab:** 🔑 Secrets → add `GEMINI_API_KEY` → turn on *Notebook access* → in the notebook, run the setup
+   cell and then the 🔑 cell (programs started with `!python` can't read Secrets on their own).
    **Laptop:** `export GEMINI_API_KEY=...` (PowerShell: `$env:GEMINI_API_KEY="..."`).
 3. Open `notebooks/06_gemini_basics.ipynb`, or run:
 ```bash
