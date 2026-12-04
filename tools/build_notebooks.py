@@ -83,8 +83,14 @@ NOTEBOOKS = {
         ("md", "## Your turn (Exercise 1.1)\nAsk an AI assistant to write the collector *without* telling it that pages overlap "
                "or that money is in cents. Run it. How many rows and how much spend does it report? Did it handle both traps, "
                "and which check proves it? Compare with other teams."),
-        ("md", "## Extension: a real public API\nThe same fetch → parse → save pattern works on live platforms. Bluesky's public "
-               "API needs no key: pull recent posts from an education brand and compare engagement."),
+        ("md", "## Extension: a real public API (not Smiley's data)\n"
+               "Smiley is fictional, so its data comes from the simulated API above. This cell applies the same "
+               "fetch → parse → save pattern to a **live** platform: it pulls real public posts from Bluesky's own "
+               "account, **@bsky.app**. Bluesky's public API needs no key and no login.\n\n"
+               "Because the data is live, the number of posts changes from run to run. Posts the account reshared from "
+               "others are skipped, so a page holds fewer than 50. Try `--actor` with the handle of another public "
+               "organization and compare engagement. No internet? Add `--offline` to read a saved copy of real "
+               "@bsky.app posts."),
         ("code", "!python demos/01_collect_data/fetch_bluesky.py --actor bsky.app --pages 2"),
     ],
     "02_prompt_to_code.ipynb": [

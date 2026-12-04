@@ -59,9 +59,12 @@ the traps, which makes comparing results across teams a good discussion.
 
 ## Extension: a real public API (Bluesky)
 
-`fetch_bluesky.py` applies the same fetch → parse → save pattern to real public posts from education
-brands on Bluesky, whose public API needs **no key and no login**. Useful for competitor benchmarking
-and for showing that the skills transfer to a live platform.
+**This is not Smiley's data.** Smiley is fictional; its data comes from the simulated API above.
+`fetch_bluesky.py` applies the same fetch → parse → save pattern to **real, live** public posts on Bluesky,
+whose public API needs **no key and no login**. By default it reads Bluesky's own account, `@bsky.app`;
+pass `--actor` with another public organization's handle for competitor benchmarking. The data is live, so
+the number of posts changes from run to run (posts the account reshared are skipped, so a page holds fewer
+than 50). `--offline` reads `sample_response.json`, a saved copy of real `@bsky.app` posts.
 
 ```bash
 python demos/01_collect_data/fetch_bluesky.py --actor bsky.app --pages 2
