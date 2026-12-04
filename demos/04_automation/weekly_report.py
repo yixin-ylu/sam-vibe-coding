@@ -103,12 +103,13 @@ def build_report(df: pd.DataFrame, plan: pd.DataFrame, week: int | None) -> tupl
         f"# Smiley campaign: weekly report, week {week} of 12",
         f"_Budget to date: ${spent:,.0f} spent vs ${planned:,.0f} planned ({spent / planned - 1:+.1%})._",
         "",
-        "| Channel | Spend | vs plan | Trials | CPA | Δ CPA | Customers | CAC | Demo req. |",
-        "|---|---:|---:|---:|---:|---:|---:|---:|---:|",
+        "| Channel | Spend | Plan | vs plan | Trials | CPA | Δ CPA | Customers | CAC | Demo req. |",
+        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for p, r in cur.sort_values("spend", ascending=False).iterrows():
         dcpa = _div(r.CPA, prev.loc[p, "CPA"]) - 1 if p in prev.index else float("nan")
-        lines.append(f"| {p} | {money(r.spend)} | {pct(r.pacing)} | {r.trials:,.0f} | {money(r.CPA, 2)} | {pct(dcpa)} "
+        lines.append(f"| {p} | {money(r.spend)} | {money(r.planned_spend_usd)} | {pct(r.pacing)} | {r.trials:,.0f} "
+                     f"| {money(r.CPA, 2)} | {pct(dcpa)} "
                      f"| {r.customers:,.0f} | {money(r.CAC)} | {r.demos:,.0f} |")
     lines += ["", "## Alerts", *(f"- {x}" for x in alerts or ["✅ No alerts this week."])]
     return "\n".join(lines), alerts

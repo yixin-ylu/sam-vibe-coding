@@ -135,7 +135,10 @@ NOTEBOOKS = {
     ],
     "04_automation.ipynb": [
         ("md", "# Demo 4: automated weekly campaign report\n{badge}\n\nBudget pacing, week-over-week CPA/CAC, "
-               "and alert rules, generated every Monday without anyone opening a spreadsheet."),
+               "and alert rules, generated every Monday without anyone opening a spreadsheet.\n\n"
+               "**The budget plan** (`data/budget_plan.csv`) gives each channel a fixed weekly amount: TikTok $1,750, "
+               "Instagram $1,500, YouTube $1,000, LinkedIn $750 ($5,000 a week, $60,000 over 12 weeks). The report's "
+               "*Plan* and *vs plan* columns compare each channel's actual spend with its amount."),
         ("code", SETUP),
         ("code", "!python demos/04_automation/weekly_report.py --week 7"),
         ("md", "Week 7 is the privacy-incident week. Now week 9, the first week the team scaled TikTok spend:"),

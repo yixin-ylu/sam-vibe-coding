@@ -2,7 +2,9 @@
 
 `weekly_report.py` turns raw post data into the Monday-morning email a CMO actually reads:
 
-- spend vs. **budget plan** per channel, plus cumulative pacing to date
+- spend vs. **budget plan** per channel (*Plan* and *vs plan* columns), plus cumulative pacing to date.
+  The plan, `data/budget_plan.csv`, gives each channel a fixed weekly amount: TikTok $1,750, Instagram $1,500,
+  YouTube $1,000, LinkedIn $750 ($5,000 a week, $60,000 over 12 weeks)
 - trials, CPA, customers, CAC and school demo requests, with week-over-week change
 - **alerts**: overspend > 10%, CPA/CAC up > 40% vs the previous 3 weeks, and a **trust signal** when parent or educator conversion drops > 30%
 - a **minimum-volume guard**: a startup's weekly numbers are small (often around 10 customers per channel), so rules only fire when there is enough data
