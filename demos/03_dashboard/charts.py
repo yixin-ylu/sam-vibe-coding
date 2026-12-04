@@ -124,16 +124,44 @@ def pillar_heatmap(df: pd.DataFrame):
 
 
 def spend_response(df: pd.DataFrame):
-    """Weekly spend vs. CPA per channel: rising CPA at higher spend = diminishing returns."""
+    """Weekly spend vs. cost per trial (CPA), one dot per channel and week.
+
+    Diminishing returns = spending more buys trials less efficiently, so dots further right sit higher.
+    Only TikTok's spend changed much (the team pushed it over plan late in the campaign), so the TikTok
+    dots answer the question; Instagram and YouTube spent about the same every week and form narrow
+    columns. Week 7 is high on every channel because of the privacy incident, not because of spend.
+    """
     w = df[(df.paid == 1) & df.platform.isin(B2C)].groupby(["platform", "week"], as_index=False)[
         ["spend_usd", "trials"]].sum()
-    w["CPA"] = w.spend_usd / w.trials
-    fig = px.scatter(w, x="spend_usd", y="CPA", color="platform", symbol="platform", hover_data=["week"],
-                     color_discrete_map=PALETTE, symbol_map=PLATFORM_SYMBOL, trendline=None,
+    w["CPA"] = w.spend_usd / w.trials.where(w.trials > 0)
+    w["label"] = w.week.map(lambda k: "wk 7" if k == 7 else "")
+
+    # TikTok weeks with clearly higher spend (25%+ above its lowest week) vs. its normal weeks
+    tt = w[w.platform == "TikTok"]
+    high = tt[tt.spend_usd > 1.25 * tt.spend_usd.min()]
+    low = tt.drop(high.index)
+    title, notes = "Weekly spend vs. cost per trial, by channel", []
+    if len(high) and len(low):
+        more = high.spend_usd.mean() / low.spend_usd.mean() - 1
+        cpa = (high.spend_usd.sum() / high.trials.sum()) / (low.spend_usd.sum() / low.trials.sum()) - 1
+        title = f"TikTok: {more:.0%} more spend, cost per trial {'up' if cpa > 0 else 'down'} {abs(cpa):.0%}"
+        notes.append("Only TikTok's spend changed much: more spend, costlier trials = diminishing returns")
+    if (w.week == 7).any():
+        notes.append("wk 7 = privacy incident (all channels)")
+    fig = px.scatter(w, x="spend_usd", y="CPA", color="platform", symbol="platform", text="label",
+                     hover_data=["week"], color_discrete_map=PALETTE, symbol_map=PLATFORM_SYMBOL,
                      category_orders={"platform": B2C},
-                     title="Spend vs. cost per trial, by week (diminishing returns?)",
-                     labels={"spend_usd": "weekly spend (USD)"}, template=TEMPLATE)
-    fig.update_traces(marker=dict(size=11, line=dict(width=1, color="white")))
+                     title=title + (f"<br><sup>{'. '.join(notes)}</sup>" if notes else ""),
+                     labels={"spend_usd": "weekly spend (USD)", "CPA": "cost per trial (USD)"}, template=TEMPLATE)
+    fig.update_traces(marker=dict(size=11, line=dict(width=1, color="white")), textposition="middle right",
+                      textfont=dict(size=10, color="#555555"))
+    fig.update_traces(textposition="middle left", selector=dict(name="TikTok"))  # keeps "wk 7" off a nearby dot
+    if len(high) and len(low):
+        weeks = sorted(high.week)
+        span = f"weeks {weeks[0]}–{weeks[-1]}" if weeks == list(range(weeks[0], weeks[-1] + 1)) else \
+            "weeks " + ", ".join(map(str, weeks))
+        fig.add_annotation(x=high.spend_usd.mean(), y=high.CPA.max(), text=f"TikTok, {span}", showarrow=True,
+                           arrowhead=2, ax=-70, ay=-28, font=dict(size=11, color="#222222"))
     return fig.update_xaxes(tickprefix="$").update_yaxes(tickprefix="$")
 
 
